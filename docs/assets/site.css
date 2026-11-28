@@ -429,6 +429,43 @@ a.card:focus-visible {
     transform: none;
   }
 }
+/* "Why Lévy Quant" section */
+.formula {
+  margin: 1.4rem 0 0;
+  padding: 1rem 1.2rem;
+  background: var(--card);
+  border: 1px solid var(--divider);
+  border-left: 3px solid var(--accent);
+  border-radius: 6px;
+  font-family: var(--mono);
+  font-size: 1.05rem;
+  color: var(--text);
+  overflow-x: auto;
+}
+
+.formula var {
+  font-style: italic;
+}
+
+.formula .term-note {
+  display: block;
+  margin-top: 0.45rem;
+  font-size: 0.78rem;
+  color: var(--text-light);
+}
+
+.name-close {
+  margin: 1.4rem 0 0;
+  max-width: 48em;
+  color: var(--text-light);
+}
+
+.card .meta {
+  font-family: var(--mono);
+  font-size: 0.75rem;
+  color: var(--accent);
+  margin-bottom: 0.5rem;
+}
 /* Sections */
 section {
   padding: 3.2rem 0;

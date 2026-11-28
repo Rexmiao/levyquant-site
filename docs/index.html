@@ -23,9 +23,9 @@
     />
     <meta name="twitter:card" content="summary" />
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
-    <link rel="stylesheet" href="assets/site.css?v=20261128i" />
-    <script src="assets/site.js?v=20261128i"></script>
-    <script src="assets/hero.js?v=20261128i" defer></script>
+    <link rel="stylesheet" href="assets/site.css?v=20261128j" />
+    <script src="assets/site.js?v=20261128j"></script>
+    <script src="assets/hero.js?v=20261128j" defer></script>
   </head>
   <body>
     <a class="skip" href="#main"><span lang="en">Skip to Content</span><span lang="zh">跳到正文</span></a>
@@ -86,6 +86,98 @@
         </p>
       </div>
 
+      <section id="why-levy">
+        <div class="wrap">
+          <p class="label"><span lang="en">The Name</span><span lang="zh">名字的由来</span></p>
+          <h2><span lang="en">Why Lévy Quant</span><span lang="zh">为什么叫 Lévy Quant</span></h2>
+          <p class="intro">
+            <span lang="en"
+              >Markets do not move smoothly. Prices drift, wobble, and sometimes jump. Much of the mathematics built
+              for exactly that behaviour carries one name: Paul Lévy.</span
+            >
+            <span lang="zh"
+              >市场不会平滑地运动。价格会漂移、会抖动，有时还会突然跳跃。专门刻画这种行为的数学，很多都冠以同一个名字：保罗·莱维（Paul Lévy）。</span
+            >
+          </p>
+          <div class="grid">
+            <div class="card">
+              <div class="meta">1886–1971</div>
+              <h3><span lang="en">Paul Lévy</span><span lang="zh">保罗·莱维</span></h3>
+              <p>
+                <span lang="en"
+                  >A French mathematician, professor at the École Polytechnique, and one of the founders of modern
+                  probability theory. He studied which laws can arise as limits of sums of many independent random
+                  effects, including non-Gaussian ones. Lévy processes, the Lévy–Khintchine formula, Lévy stable laws
+                  and Lévy flights carry his name, and much of what we know about Brownian motion comes from his
+                  work.</span
+                >
+                <span lang="zh"
+                  >法国数学家，曾任巴黎综合理工学院教授，是现代概率论的奠基人之一。他研究大量独立随机因素叠加后可能出现的极限分布，其中包括非正态的分布。Lévy 过程、Lévy–辛钦公式、Lévy 稳定分布和 Lévy 飞行都以他命名，我们对布朗运动的许多认识也来自他的工作。</span
+                >
+              </p>
+            </div>
+            <div class="card">
+              <div class="meta"><span lang="en">The Process</span><span lang="zh">过程</span></div>
+              <h3><span lang="en">What a Lévy Process Is</span><span lang="zh">什么是 Lévy 过程</span></h3>
+              <p>
+                <span lang="en"
+                  >A random path that starts at zero and has independent, stationary increments: what happens in the
+                  next interval does not depend on the past, and its law depends only on the interval's length, not on
+                  when it starts. Brownian motion with drift is the only such process with continuous paths; allowing
+                  jumps gives the whole family.</span
+                >
+                <span lang="zh"
+                  >一条从零出发、增量相互独立且平稳的随机路径：下一段时间里发生什么与过去无关，其规律只取决于时间段的长短，而与它从何时开始无关。带漂移的布朗运动是其中唯一路径连续的一类；允许跳跃，就得到整个过程族。</span
+                >
+              </p>
+            </div>
+            <div class="card">
+              <div class="meta"><span lang="en">Markets</span><span lang="zh">市场</span></div>
+              <h3><span lang="en">Why It Matters in Markets</span><span lang="zh">为什么它对市场重要</span></h3>
+              <p>
+                <span lang="en"
+                  >Real returns have fat tails and sudden gaps that a Gaussian random walk underrates. Since
+                  Mandelbrot's study of cotton prices (1963), finance has used Lévy-based models for exactly this:
+                  jump-diffusions for option pricing (Merton, 1976), variance gamma and CGMY models, and Lévy-driven
+                  Ornstein–Uhlenbeck processes for stochastic volatility (Barndorff-Nielsen &amp; Shephard,
+                  2001).</span
+                >
+                <span lang="zh"
+                  >真实的收益率有厚尾，也会突然跳空，正态随机游走会低估这些情况。自曼德尔布罗特（Mandelbrot）研究棉花价格（1963）以来，金融学一直用基于 Lévy 过程的模型来处理这类问题：用于期权定价的跳跃扩散模型（Merton，1976）、方差伽马和 CGMY 模型，以及刻画随机波动率的 Lévy 驱动的 Ornstein–Uhlenbeck 过程（Barndorff-Nielsen 与 Shephard，2001）。</span
+                >
+              </p>
+            </div>
+          </div>
+          <p class="formula">
+            <var>X</var><sub>t</sub> = <var>b</var>·<var>t</var> + <var>σ</var>·<var>W</var><sub>t</sub> +
+            <var>J</var><sub>t</sub>
+            <span class="term-note"
+              ><span lang="en"
+                >Lévy–Itô decomposition: drift + Brownian diffusion + an independent pure-jump part (small jumps
+                compensated). The process is fully described by its triplet (b, σ², ν); the Lévy measure ν says how
+                often jumps of each size arrive.</span
+              ><span lang="zh"
+                >Lévy–伊藤分解：漂移 + 布朗扩散 + 独立的纯跳跃部分（小跳跃经过补偿）。过程由三元组 (b, σ², ν) 完全刻画，其中 Lévy 测度 ν 描述各种大小的跳跃出现得有多频繁。</span
+              ></span
+            >
+          </p>
+          <p class="name-close">
+            <span lang="en"
+              >Why we chose the name: our research starts from the same idea, that market risk includes jumps, not
+              only noise. The <a href="https://volatility.levyquant.ai/">Lévy Volatility Lab</a> tests a Gamma–OU
+              volatility model, a Lévy-driven OU process, against HAR, EWMA and persistence benchmarks on real data,
+              and the animation at the top of this page is a simulated Lévy–OU path: an OU process driven by Gaussian
+              noise plus jumps. The accent on the é is his.</span
+            >
+            <span lang="zh"
+              >我们为什么用这个名字：我们的研究从同一个想法出发——市场风险不只是噪声，还包括跳跃。<a
+                href="https://volatility.levyquant.ai/"
+                >Lévy 波动率实验室</a
+              >在真实数据上把 Gamma–OU 波动率模型（一种 Lévy 驱动的 OU 过程）与 HAR、EWMA 和持续性基准对比；本页顶部的动画就是一条模拟的 Lévy–OU 路径，即由高斯噪声加跳跃驱动的 OU 过程。é 上的那一撇，来自他的名字。</span
+            >
+          </p>
+        </div>
+      </section>
       <section id="share">
         <div class="wrap">
           <p class="label"><span lang="en">What We Share</span><span lang="zh">我们分享什么</span></p>
