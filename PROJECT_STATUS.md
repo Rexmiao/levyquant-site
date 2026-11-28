@@ -1,0 +1,90 @@
+# Lévy Quant hub: project status
+
+Last updated: 2026-11-28 (America/New_York). Written by the Claude session "Lévy Quant 总站主页" for whoever opens this project next (Codex or Claude). Everything below was checked on that date unless marked otherwise. For the detailed rules, read `SPEC.md` (Chinese).
+
+## What this is
+
+A single bilingual landing page for Lévy Quant, an open, non-commercial quantitative research platform run by one person. It lives at the root domain <https://levyquant.ai/> and only introduces the platform and links out; every product keeps its own subdomain. The personal academic site (`rexy.levyquant.ai`, source in `../site-source`) is a different project maintained elsewhere and is not covered here.
+
+## Live setup (verified 2026-11-28)
+
+- **Site**: <https://levyquant.ai/> returns 200. `http://levyquant.ai/` and `https://www.levyquant.ai/` redirect (301) to `https://levyquant.ai/`.
+- **Repository**: public `Rexmiao/levyquant-site`, branch `main`. Remote head before the commit that added this file: `a5b7776`.
+- **GitHub Pages**: deploy from branch `main`, folder `/docs`; custom domain `levyquant.ai`; certificate issued; Enforce HTTPS on; status `built`. `docs/CNAME` contains `levyquant.ai`, `docs/.nojekyll` disables Jekyll.
+- **Cloudflare DNS (zone `levyquant.ai`, all DNS only, not proxied)**:
+  - four `A` records for the apex: `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`
+  - `CNAME www` → `rexmiao.github.io`
+  - other records in the same zone belong to other projects: `rexy` → `rexmiao.github.io`; `daily`, `alphalab`, `volatility`, `trading`, `option-chain-watcher` → `hf.space`
+- **Licences**: code MIT (`LICENSE`), written content CC BY-NC 4.0 (`LICENSE-CONTENT.md`); the footer states both.
+
+## What the page contains
+
+Sections in order: hero (with animation), "Why Lévy Quant" (Paul Lévy, Lévy processes and the Lévy–Itô decomposition, Lévy-based models in finance, link to the Volatility Lab; fact-checked against standard references), "Five Kinds of Work" (Research, Strategies, Learn, Systems, Notes), Systems, How We Publish, About, News. Navigation follows the same order and ends with About and News.
+
+Systems cards and where they link (all returned 200 on 2026-11-28):
+
+| Card | Link | Tag |
+| --- | --- | --- |
+| Daily Brief | `https://daily.levyquant.ai/` | Live |
+| Alpha Lab | `https://alphalab.levyquant.ai/` | Simulated |
+| Lévy Quant Trading System | `https://github.com/Rexmiao/levyquant-trading` and `https://trading.levyquant.ai/` (order desk and terminal demo) | Paper Only |
+| Lévy Volatility Lab | `https://volatility.levyquant.ai/` | Live |
+| PCR Market Watch | `https://option-chain-watcher.levyquant.ai/` | Live |
+
+The News section (last on the page) starts with the 2026-11-28 open-source release of the Trading System, then trade notes and research articles hosted on `rexy.levyquant.ai`.
+
+## Done on 2026-11-28
+
+- Built the page, created the repository, enabled Pages from `/docs`, bound `levyquant.ai`, added the Cloudflare records, waited for the certificate, enabled Enforce HTTPS.
+- Ran a four-angle review (facts, bilingual copy, accessibility and layout, publish readiness) with independent verification; fixed the 21 confirmed findings.
+- Added the hero animation adapted from the personal site's `quant-hero.js`: Lévy–OU path and Rips complex in a bottom strip, rotating torus beside the copy.
+- Added the Trading System card, then its GitHub link, its demo link, and the move of its demo to `trading.levyquant.ai`; switched PCR to `option-chain-watcher.levyquant.ai`.
+- Applied the user's style decisions: brand written "Lévy Quant" (two words) in all display text, both words in the accent colour; English headings and labels in title case; every new visit opens in dark mode; release news at the bottom of the page instead of the hero.
+- Added the "Why Lévy Quant" section after the hero (commit `0a7a7c8`); its claims were checked by four independent reviewers (history, mathematics, finance, Chinese wording) and corrected, e.g. the only continuous Lévy process is Brownian motion with drift.
+- Every other Lévy Quant site now links back to `https://levyquant.ai/` (personal site, Volatility Lab, daily brief, Alpha Lab, PCR, trading demo). Those changes were made in their own sessions; this session checked each one live.
+
+## Open items
+
+- **"Learn" card**: done 2026-11-28, now points to the training guide inside the Research Lab, `https://alphalab.levyquant.ai/?view=guide`.
+- **Strategies card**: links to a method note (GEX and Max Pain), not a full strategy write-up with results and parameters. The card text says so honestly. A real strategy page does not exist yet.
+- **Single page only**: the user decided the hub stays one page for now. No static-site generator is set up.
+- **Not verified**: real screen-reader behaviour, and rendering in mainland China (Google Fonts may load slowly there; the font stack falls back to system fonts).
+
+## Next steps
+
+1. If the user wants more than one page later, add pages only for content that has no other home (most likely Strategies and Learn).
+
+## Key files
+
+- `docs/index.html`: the whole page. Every visible string is a pair of `<span lang="en">` and `<span lang="zh">`.
+- `docs/assets/site.css`: palette tokens, layout, animation hosts, title-case-independent styles.
+- `docs/assets/site.js`: language switch (`localStorage` key `lq-lang`, also `?lang=zh`) and theme switch (`sessionStorage` key `lq-theme`; clears the old `localStorage` key `quant-theme`).
+- `docs/assets/hero.js`: canvas animation. Hosts are elements with `data-backdrop="hero"` or `"torus"`.
+- `SPEC.md`: rules and decisions (domain table, wording rules, design rules).
+
+## How to publish
+
+There is no build step. `git` is not on PATH on this machine, and the folder is in Dropbox, so `.git` is kept out of it:
+
+1. Clone or reuse a checkout outside Dropbox (the last one was in a temporary scratch folder and may be gone).
+2. Copy the tracked files from this folder into it: `docs/`, `SPEC.md`, `README.md`, `LICENSE`, `LICENSE-CONTENT.md`, `PROJECT_STATUS.md`, `AGENTS.md` (the last two are public in the repository since 2026-11-28, at the user's request).
+3. Commit with GitHub Desktop's bundled git, using a message file (`commit -F file`): PowerShell 5.1 breaks commit messages that contain double quotes when passed with `-m`.
+4. Push with the GitHub CLI credential helper:
+   `git -c credential.helper= -c "credential.helper=!'C:/Program Files/GitHub CLI/gh.exe' auth git-credential" push origin main`
+5. Wait about 30 seconds, then compare the live `https://levyquant.ai/` and changed assets with the local files, and check the page in a browser (both languages, both themes, phone width).
+
+The GitHub CLI token is a fine-grained token limited to selected repositories. It can push contents to this repository but could not create repositories or change Pages settings; those were done on the signed-in github.com settings pages.
+
+## Pitfalls
+
+- **Asset versions**: `index.html` loads CSS/JS with `?v=20261128j`. Bump the suffix whenever any of the three files changes; otherwise returning visitors get new HTML with old CSS for up to 10 minutes (GitHub Pages cache).
+- **Language rule and buttons**: the CSS that hides the other language must exclude `button`, because the language button carries the `lang` of the language it names. Without the exclusion the "EN" button vanished in Chinese mode.
+- **Card grid specificity**: `.grid` is defined after `.systems-grid`; the systems rule is written `.grid.systems-grid` so it wins.
+- **Light-mode animation**: `hero.js` draws at strength 1.7 in light mode; lower values are hard to see on the light background.
+- **Hidden browser pane**: when the in-app browser pane is hidden, the page reports a 0 px window, fake horizontal overflow (246 px) and half-finished entrance animations. Re-check at a real width before treating these as bugs.
+- **Name section**: keep its mathematics exact if edited (definition starts at zero with independent stationary increments; the formula's J is the pure-jump part with small jumps compensated; finance models are "Lévy-based").
+- **Wording**: Trading System text must stay "paper trading only, live trading not implemented"; do not call it live, hosted, production-ready or profitable, and do not add a CI badge unless its CI passes. The demo uses made-up prices and is not a trading record. Write "open, non-commercial", not "non-profit organization".
+- **Brand**: display text "Lévy Quant" (two words, accented é); ASCII `levyquant` only in URLs, domains, repository names and code.
+- **PCR domain**: `option-chain-watcher.levyquant.ai`, not `pcr.` or `optionwatch.`.
+- **Other sites**: the products and the personal site are maintained in their own sessions or projects. Ask there instead of editing them from here.
+- **CPU**: keep the machine's CPU below 95%; close preview servers and animated tabs after checks.
