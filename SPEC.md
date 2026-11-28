@@ -22,7 +22,7 @@ LévyQuant 是公益性质（开放、非商业）的量化研究平台，公开
 | `alphalab.levyquant.ai` | Alpha Lab | Hugging Face Space `alpha-trading-lab` | 已上线 |
 | `volatility.levyquant.ai` | Lévy Volatility Lab | Hugging Face Space `levy-volatility-lab` | 已上线 |
 | `pcr.levyquant.ai` | PCR Market Watch | Hugging Face Space | 未绑定；目前链接到个人站的项目页 |
-| — | 交易系统（LevyQuant Trading System） | 用户本机运行，连接券商模拟账户 | 无网址；源码仓库待公开，首页卡片写"源代码准备公开中"，公开后再加链接 |
+| — | 交易系统（LevyQuant Trading System） | 用户本机运行，连接 moomoo 模拟账户 | 无网址；开源仓库 <https://github.com/Rexmiao/levyquant-trading>（MIT，2026-11-28 公开）。卡片只写"仅模拟盘、未实现实盘、模拟账户上仅完成一笔限价单下单/回读/撤单，其余离线测试"，不得写成实盘或盈利系统；CI 结果出来前不加测试徽章 |
 
 发布步骤（2026-11-28 经用户确认后按此顺序执行）：
 
