@@ -1,4 +1,4 @@
-// Geometric quant backdrop for the LévyQuant hub (adapted from rexy.levyquant.ai).
+// Geometric quant backdrop for the Lévy Quant hub (adapted from rexy.levyquant.ai).
 // Hosts carry data-backdrop="hero" (path strip + Rips complex) or "torus".
 // Draws a lattice of grid nodes and a simulated mean-reverting path with
 // occasional jumps (a Lévy-driven OU illustration) behind `.quant-hero` and

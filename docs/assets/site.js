@@ -48,7 +48,7 @@
       b.setAttribute("lang", lang === "zh" ? "en" : "zh-CN");
     }
     document.title =
-      lang === "zh" ? "LévyQuant · 开放的量化研究平台" : "LévyQuant · Open quantitative research";
+      lang === "zh" ? "Lévy Quant · 开放的量化研究平台" : "Lévy Quant · Open quantitative research";
     setTheme(root.getAttribute("data-theme") === "light" ? "light" : "dark");
   }
 
