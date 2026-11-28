@@ -121,12 +121,12 @@ a:hover {
   font-family: var(--mono);
   font-weight: 600;
   font-size: 1.1rem;
-  color: var(--text);
+  color: var(--accent);
   letter-spacing: 0.01em;
 }
 
 .brand b {
-  color: var(--accent);
+  color: inherit;
   font-weight: 600;
 }
 

@@ -56,7 +56,28 @@
   var stored = read("lq-lang");
   var lang = query === "zh" || query === "en" ? query : stored === "zh" ? "zh" : "en";
   if (query === "zh" || query === "en") write("lq-lang", query);
-  var theme = read("quant-theme") === "light" ? "light" : "dark";
+  // Every new visit opens in dark. A theme switch lasts only for this tab's
+  // visit (sessionStorage); the old permanent "quant-theme" key is cleared.
+  function readSession(key) {
+    try {
+      return sessionStorage.getItem(key);
+    } catch (e) {
+      return null;
+    }
+  }
+  function writeSession(key, value) {
+    try {
+      sessionStorage.setItem(key, value);
+    } catch (e) {
+      /* storage unavailable: the choice lasts for this page view only */
+    }
+  }
+  try {
+    localStorage.removeItem("quant-theme");
+  } catch (e) {
+    /* nothing to clear */
+  }
+  var theme = readSession("lq-theme") === "light" ? "light" : "dark";
   root.setAttribute("data-theme", theme);
   setLang(lang);
 
@@ -69,7 +90,7 @@
     });
     document.getElementById("theme-toggle").addEventListener("click", function () {
       theme = theme === "dark" ? "light" : "dark";
-      write("quant-theme", theme);
+      writeSession("lq-theme", theme);
       setTheme(theme);
     });
   });
