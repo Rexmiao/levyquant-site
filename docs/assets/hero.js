@@ -241,7 +241,8 @@
     var accent = hexToRgb(this.colors.accent);
     this.warmRgb = hexToRgb(this.colors.spark);
     var muted = hexToRgb(this.colors.muted);
-    var strength = this.colors.light ? 0.75 : 1;
+    // Light paper needs stronger strokes than the dark theme to stay readable.
+    var strength = this.colors.light ? 1.7 : 1;
     ctx.clearRect(0, 0, w, h);
     // Keep header text unobstructed: draw only in the free space to its right.
     if (this.compact && !this.hasRoom()) {
@@ -553,10 +554,10 @@
     var parallels = 9;
     var m;
     for (m = 0; m < meridians; m++) {
-      strokeCurve((m / meridians) * TWO_PI, true, 36, 0.32, 0.8);
+      strokeCurve((m / meridians) * TWO_PI, true, 36, 0.32, this.colors.light ? 1 : 0.8);
     }
     for (m = 0; m < parallels; m++) {
-      strokeCurve((m / parallels) * TWO_PI, false, 72, 0.26, 0.8);
+      strokeCurve((m / parallels) * TWO_PI, false, 72, 0.26, this.colors.light ? 1 : 0.8);
     }
     // Generators of the torus's first homology: one meridian, one longitude.
     strokeCurve(0, true, 48, 0.95, 1.5);

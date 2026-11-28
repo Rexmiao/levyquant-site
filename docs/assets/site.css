@@ -130,6 +130,11 @@ a:hover {
   font-weight: 600;
 }
 
+/* Visual gap between the two halves of the logo; the name stays one word. */
+.brand-quant {
+  margin-left: 0.32em;
+}
+
 .nav-links {
   display: flex;
   gap: 1.1rem;
