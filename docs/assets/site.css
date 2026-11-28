@@ -505,6 +505,23 @@ a.card:hover {
   overflow-wrap: anywhere;
 }
 
+/* A card with more than one destination: the card itself is not a link. */
+.card-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1.1rem;
+  margin-top: auto;
+  padding-top: 0.9rem;
+  font-family: var(--mono);
+  font-size: 0.78rem;
+}
+
+.demo-note {
+  margin-top: 0.5rem;
+  font-size: 0.78rem;
+  color: var(--text-light);
+}
+
 .tag {
   align-self: flex-start;
   font-family: var(--mono);

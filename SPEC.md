@@ -22,7 +22,7 @@ Lévy Quant 是公益性质（开放、非商业）的量化研究平台，公�
 | `alphalab.levyquant.ai` | Alpha Lab | Hugging Face Space `alpha-trading-lab` | 已上线 |
 | `volatility.levyquant.ai` | Lévy Volatility Lab | Hugging Face Space `levy-volatility-lab` | 已上线 |
 | `pcr.levyquant.ai` | PCR Market Watch | Hugging Face Space | 未绑定；目前链接到个人站的项目页 |
-| — | 交易系统（LevyQuant Trading System） | 用户本机运行，连接 moomoo 模拟账户 | 无网址；开源仓库 <https://github.com/Rexmiao/levyquant-trading>（MIT，2026-11-28 公开）。卡片只写"仅模拟盘、未实现实盘、模拟账户上仅完成一笔限价单下单/回读/撤单，其余离线测试"，不得写成实盘或盈利系统；CI 结果出来前不加测试徽章 |
+| — | 交易系统（LevyQuant Trading System） | 用户本机运行，连接 moomoo 模拟账户 | 无网址；开源仓库 <https://github.com/Rexmiao/levyquant-trading>（MIT，2026-11-28 公开）；演示页 <https://huggingface.co/spaces/Rexymiao/levyquant-trading>（静态 Space，在浏览器里用虚构价格运行下单规则，无券商、账户或行情数据；暂无自定义子域名，加子域名需用户确认）。卡片有"GitHub 源码"和"下单台演示"两个链接，并注明演示不是交易记录。卡片只写"仅模拟盘、未实现实盘、模拟账户上仅完成一笔限价单下单/回读/撤单，其余离线测试"，不得写成实盘或盈利系统；CI 结果出来前不加测试徽章 |
 
 发布步骤（2026-11-28 经用户确认后按此顺序执行）：
 
@@ -61,7 +61,7 @@ Lévy Quant 是公益性质（开放、非商业）的量化研究平台，公�
 - 英文标题、按钮、卡片链接文字和列表标题用首字母大写的标题式写法（用户 2026-11-28 要求），虚词 a/an/the/and/of/in/to/by/as 小写；正文段落仍用句子式。导航标志写作"Lévy Quant"，Lévy 用强调色。
 - 浅色主题下动画线条按 1.7 倍强度绘制，否则在浅底上看不清。
 - 手机宽度下导航换行，页面不出现横向滚动。
-- `index.html` 引用 CSS/JS 时带 `?v=日期+字母（当前 20261128f）` 版本号；每次改动这三个文件都要更新版本号，否则回访者会在 GitHub Pages 的 10 分钟缓存内拿到新 HTML 配旧样式。
+- `index.html` 引用 CSS/JS 时带 `?v=日期+字母（当前 20261128g）` 版本号；每次改动这三个文件都要更新版本号，否则回访者会在 GitHub Pages 的 10 分钟缓存内拿到新 HTML 配旧样式。
 
 ## 文件
 

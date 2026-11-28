@@ -23,9 +23,9 @@
     />
     <meta name="twitter:card" content="summary" />
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
-    <link rel="stylesheet" href="assets/site.css?v=20261128f" />
-    <script src="assets/site.js?v=20261128f"></script>
-    <script src="assets/hero.js?v=20261128f" defer></script>
+    <link rel="stylesheet" href="assets/site.css?v=20261128g" />
+    <script src="assets/site.js?v=20261128g"></script>
+    <script src="assets/hero.js?v=20261128g" defer></script>
   </head>
   <body>
     <a class="skip" href="#main"><span lang="en">Skip to Content</span><span lang="zh">跳到正文</span></a>
@@ -145,8 +145,8 @@
           <p class="label"><span lang="en">Systems</span><span lang="zh">系统</span></p>
           <h2><span lang="en">Available Today</span><span lang="zh">目前可用的系统</span></h2>
           <p class="intro">
-            <span lang="en">Three run at their own address under levyquant.ai and open in English or Chinese. PCR Market Watch is a downloadable bilingual app, linked here through its project page. The Trading System runs on your own computer; its open-source code is on GitHub.</span>
-            <span lang="zh">其中三个在 levyquant.ai 下有自己的地址，支持中英文；PCR Market Watch 是可下载的中英双语本地应用，这里链接到它的项目页；交易系统在你自己的电脑上运行，开源代码在 GitHub 上。</span>
+            <span lang="en">Three run at their own address under levyquant.ai and open in English or Chinese. PCR Market Watch is a downloadable bilingual app, linked here through its project page. The Trading System runs on your own computer; its open-source code is on GitHub, with an in-browser demo of its order rules.</span>
+            <span lang="zh">其中三个在 levyquant.ai 下有自己的地址，支持中英文；PCR Market Watch 是可下载的中英双语本地应用，这里链接到它的项目页；交易系统在你自己的电脑上运行，开源代码在 GitHub 上，另有一个在浏览器里演示下单规则的页面。</span>
           </p>
           <div class="grid systems-grid">
             <a class="card" href="https://daily.levyquant.ai/">
@@ -169,7 +169,7 @@
               </p>
               <span class="host">alphalab.levyquant.ai</span>
             </a>
-            <a class="card" href="https://github.com/Rexmiao/levyquant-trading">
+            <div class="card">
               <span class="tag sim"><span lang="en">Paper Only</span><span lang="zh">仅模拟盘</span></span>
               <h3><span lang="en">Lévy Quant Trading System</span><span lang="zh">Lévy Quant 交易系统</span></h3>
               <p>
@@ -183,8 +183,19 @@
                   >在你自己电脑上运行的美股交易后端，连接 moomoo 模拟账户：5 分钟信号、风控限额、下单，以及每笔订单的对账。未实现实盘交易。目前在模拟账户上只完成过一笔限价单的下单、回读和撤单，其余功能都是离线测试。</span
                 >
               </p>
-              <span class="host">github.com/Rexmiao/levyquant-trading</span>
-            </a>
+              <span class="card-links">
+                <a href="https://github.com/Rexmiao/levyquant-trading"
+                  ><span lang="en">Source on GitHub →</span><span lang="zh">GitHub 源码 →</span></a
+                >
+                <a href="https://huggingface.co/spaces/Rexymiao/levyquant-trading"
+                  ><span lang="en">Order Desk Demo →</span><span lang="zh">下单台演示 →</span></a
+                >
+              </span>
+              <span class="demo-note"
+                ><span lang="en">The demo runs the system's order rules in your browser with made-up prices; it is not a trading record.</span
+                ><span lang="zh">演示在你的浏览器里用虚构价格运行系统的下单规则，不是交易记录。</span></span
+              >
+            </div>
             <a class="card" href="https://volatility.levyquant.ai/">
               <span class="tag live"><span lang="en">Live</span><span lang="zh">在线</span></span>
               <h3>Lévy Volatility Lab</h3>
