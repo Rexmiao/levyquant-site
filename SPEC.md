@@ -22,7 +22,7 @@ Lévy Quant 是公益性质（开放、非商业）的量化研究平台，公�
 | `alphalab.levyquant.ai` | Alpha Lab | Hugging Face Space `alpha-trading-lab` | 已上线 |
 | `volatility.levyquant.ai` | Lévy Volatility Lab | Hugging Face Space `levy-volatility-lab` | 已上线 |
 | `trading.levyquant.ai` | 交易系统下单台演示 | Hugging Face 静态 Space `levyquant-trading` | 2026-11-28 已上线 |
-| `pcr.levyquant.ai` | PCR Market Watch | Hugging Face Space | 未绑定；目前链接到个人站的项目页 |
+| `option-chain-watcher.levyquant.ai` | PCR Market Watch | Hugging Face Space `pcr-market-watch` | 已上线（用户选定此域名，不是 pcr. 或 optionwatch.）；2026-11-28 核对数据接口全部 200，总站卡片已链接 |
 | — | 交易系统（LevyQuant Trading System） | 用户本机运行，连接 moomoo 模拟账户 | 无网址；开源仓库 <https://github.com/Rexmiao/levyquant-trading>（MIT，2026-11-28 公开）；演示页 <https://trading.levyquant.ai/>（Hugging Face 静态 Space `Rexymiao/levyquant-trading`，在浏览器里用虚构价格运行下单规则，无券商、账户或行情数据；用户 2026-11-28 选定子域名，CNAME 由交易系统会话添加）。卡片有"GitHub 源码"和"下单台演示"两个链接，并注明演示不是交易记录。卡片只写"仅模拟盘、未实现实盘、模拟账户上仅完成一笔限价单下单/回读/撤单，其余离线测试"，不得写成实盘或盈利系统；CI 结果出来前不加测试徽章 |
 
 发布步骤（2026-11-28 经用户确认后按此顺序执行）：
@@ -74,4 +74,3 @@ Lévy Quant 是公益性质（开放、非商业）的量化研究平台，公�
 
 - 何时把栏目做成独立页面：等某类内容没有地方放时再加（最可能是策略和教学），届时再选静态生成器。
 - 现有文章是否从个人站迁到总站。
-- PCR 是否绑定 `pcr.levyquant.ai`。
