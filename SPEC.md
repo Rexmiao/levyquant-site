@@ -22,6 +22,7 @@ LévyQuant 是公益性质（开放、非商业）的量化研究平台，公开
 | `alphalab.levyquant.ai` | Alpha Lab | Hugging Face Space `alpha-trading-lab` | 已上线 |
 | `volatility.levyquant.ai` | Lévy Volatility Lab | Hugging Face Space `levy-volatility-lab` | 已上线 |
 | `pcr.levyquant.ai` | PCR Market Watch | Hugging Face Space | 未绑定；目前链接到个人站的项目页 |
+| — | 交易系统（LevyQuant Trading System） | 用户本机运行，连接券商模拟账户 | 无网址；源码仓库待公开，首页卡片写"源代码准备公开中"，公开后再加链接 |
 
 发布步骤（2026-11-28 经用户确认后按此顺序执行）：
 
@@ -37,7 +38,7 @@ LévyQuant 是公益性质（开放、非商业）的量化研究平台，公开
 | Research 研究 | 成型的研究长文 | Lévy/OU 波动率与美股对比、数据与方法、Data Sources & Research Workflow |
 | Strategies 策略 | 思路、结果、完整代码和参数 | GEX / Max Pain 框架、Alpha Lab 五分钟支撑阻力规则 |
 | Learn 教学 | 按学习路径排序 | Alpha Lab 教学指南 |
-| Systems 系统 | 工具、架构、源码 | 每日日报、Alpha Lab、Lévy Volatility Lab、PCR Market Watch |
+| Systems 系统 | 工具、架构、源码 | 每日日报、Alpha Lab、交易系统、Lévy Volatility Lab、PCR Market Watch |
 | Notes 笔记 | 带日期的短文和复盘 | Trading Reflections |
 | About 关于 | 使命、成员 | 成员卡片链接到各自个人页 |
 
@@ -53,13 +54,15 @@ LévyQuant 是公益性质（开放、非商业）的量化研究平台，公开
 
 - 沿用个人站的深蓝、薄荷绿、24 px 网格配色和 IBM Plex 字体，默认深色，可切换浅色（`localStorage` 键 `quant-theme`）。
 - 双语：默认英文，导航栏一个按钮切换中文（键 `lq-lang`，也支持 `?lang=zh`）。每段文字用 `<span lang="en">` 和 `<span lang="zh">` 成对书写。
-- 首页不放持续运行的动画，路径图是静态 SVG。
+- 首屏动画沿用个人站 `quant-hero.js` 的做法（`docs/assets/hero.js`，用户 2026-11-28 要求）：首屏底部是模拟的 Lévy–OU 路径和 Vietoris–Rips 复形，文字右侧是旋转的环面线框，两条生成元回路高亮。画布 `aria-hidden`，离开视口或标签页隐藏时暂停，帧率上限约 40 fps，系统设置"减少动态效果"时只画一帧静态图；屏宽 900 px 以下不显示环面；打印时隐藏。
+- 文字和卡片有短暂的上浮入场效果，可点击的卡片悬停时轻微抬起。
+- 语言切换按钮带有它所指语言的 `lang` 属性，因此隐藏另一语言的 CSS 规则排除了 `button`。
 - 手机宽度下导航换行，页面不出现横向滚动。
 
 ## 文件
 
 - `docs/index.html`：首页，导航指向页内锚点，各区块再链接到实际所在的网页。
-- `docs/assets/site.css`、`docs/assets/site.js`、`docs/assets/favicon.svg`：样式、语言和主题切换、图标。`docs/.nojekyll` 关闭 Jekyll 处理。
+- `docs/assets/site.css`、`docs/assets/site.js`、`docs/assets/hero.js`、`docs/assets/favicon.svg`：样式、语言和主题切换、首屏动画、图标。`docs/.nojekyll` 关闭 Jekyll 处理。
 - 本地预览：用任意静态文件服务器直接服务 `docs/`（例如 `python -m http.server 4020 --directory docs`），无构建步骤。
 
 ## 待定

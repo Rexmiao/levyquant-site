@@ -25,6 +25,7 @@
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="assets/site.css" />
     <script src="assets/site.js"></script>
+    <script src="assets/hero.js" defer></script>
   </head>
   <body>
     <a class="skip" href="#main"><span lang="en">Skip to content</span><span lang="zh">跳到正文</span></a>
@@ -48,8 +49,9 @@
     </header>
 
     <main id="main">
-      <div class="hero">
-        <div class="wrap">
+      <div class="hero" data-backdrop="hero">
+        <div class="wrap hero-layout">
+          <div class="hero-copy">
           <p class="eyebrow">
             <span lang="en">Open · Non-commercial · Reproducible</span>
             <span lang="zh">开放 · 非商业 · 可复现</span>
@@ -76,31 +78,12 @@
               <span lang="en">Explore the systems</span><span lang="zh">查看量化系统</span>
             </a>
           </div>
-
-          <svg class="path" viewBox="0 0 1000 150" aria-hidden="true">
-            <line class="base" x1="0" y1="118" x2="1000" y2="118" />
-            <polyline
-              class="line"
-              points="0,96 30,92 60,97 90,88 120,91 150,84 180,89 210,80 240,84 270,78 300,82"
-            />
-            <line class="jump" x1="300" y1="82" x2="300" y2="44" />
-            <polyline
-              class="line"
-              points="300,44 330,50 360,46 390,55 420,52 450,60 480,57 510,65 540,61 570,68 600,64 630,70"
-            />
-            <line class="jump" x1="630" y1="70" x2="630" y2="104" />
-            <polyline
-              class="line"
-              points="630,104 660,98 690,101 720,92 750,95 780,86 810,90 840,80 870,83 900,74 930,77 960,68 1000,64"
-            />
-            <circle class="dot" cx="300" cy="44" r="3.5" />
-            <circle class="dot" cx="630" cy="104" r="3.5" />
-          </svg>
-          <p class="caption">
-            <span lang="en">Illustration only: a path with jumps, the kind of process the name refers to.</span>
-            <span lang="zh">仅为示意：一条带跳跃的路径，名字里的 Lévy 指的就是这类过程。</span>
-          </p>
+          </div>
+          <div class="hero-torus" data-backdrop="torus" aria-hidden="true"></div>
         </div>
+        <p class="strip-label" aria-hidden="true">
+          <span lang="en">Simulated Lévy–OU path</span><span lang="zh">模拟的 Lévy–OU 路径</span>
+        </p>
       </div>
 
       <section id="share">
@@ -142,7 +125,7 @@
                 <span lang="en">The tools we run, how they are built, and their source.</span>
                 <span lang="zh">我们在用的工具、它们的搭建方式和源代码。</span>
               </p>
-              <span class="host"><span lang="en">Four systems below ↓</span><span lang="zh">见下方四个系统 ↓</span></span>
+              <span class="host"><span lang="en">Five systems below ↓</span><span lang="zh">见下方五个系统 ↓</span></span>
             </a>
             <a class="card" href="#notes">
               <div class="num">05</div>
@@ -162,10 +145,10 @@
           <p class="label"><span lang="en">Systems</span><span lang="zh">系统</span></p>
           <h2><span lang="en">Available today</span><span lang="zh">目前可用的系统</span></h2>
           <p class="intro">
-            <span lang="en">Three run at their own address under levyquant.ai and open in English or Chinese. PCR Market Watch is a downloadable bilingual app, linked here through its project page.</span>
-            <span lang="zh">其中三个在 levyquant.ai 下有自己的地址，支持中英文；PCR Market Watch 是可下载的中英双语本地应用，这里链接到它的项目页。</span>
+            <span lang="en">Three run at their own address under levyquant.ai and open in English or Chinese. PCR Market Watch is a downloadable bilingual app, linked here through its project page. The Trading System runs on your own computer; its source is being prepared for release.</span>
+            <span lang="zh">其中三个在 levyquant.ai 下有自己的地址，支持中英文；PCR Market Watch 是可下载的中英双语本地应用，这里链接到它的项目页；交易系统在你自己的电脑上运行，源代码正在准备公开。</span>
           </p>
-          <div class="grid">
+          <div class="grid systems-grid">
             <a class="card" href="https://daily.levyquant.ai/">
               <span class="tag live"><span lang="en">Live</span><span lang="zh">在线</span></span>
               <h3><span lang="en">Daily Brief</span><span lang="zh">每日日报</span></h3>
@@ -186,6 +169,21 @@
               </p>
               <span class="host">alphalab.levyquant.ai</span>
             </a>
+            <div class="card">
+              <span class="tag sim"><span lang="en">Paper only</span><span lang="zh">仅模拟盘</span></span>
+              <h3><span lang="en">Trading System</span><span lang="zh">交易系统</span></h3>
+              <p>
+                <span lang="en"
+                  >A local back end for U.S. stocks that runs on your own computer against a broker paper account:
+                  5-minute signals, risk limits, orders, and reconciliation of every order. Live trading is not
+                  implemented.</span
+                >
+                <span lang="zh"
+                  >在你自己电脑上运行的美股交易后端，连接券商模拟账户：5 分钟信号、风控限额、下单，以及每笔订单的对账。未实现实盘交易。</span
+                >
+              </p>
+              <span class="host"><span lang="en">Source release in preparation</span><span lang="zh">源代码准备公开中</span></span>
+            </div>
             <a class="card" href="https://volatility.levyquant.ai/">
               <span class="tag live"><span lang="en">Live</span><span lang="zh">在线</span></span>
               <h3>Lévy Volatility Lab</h3>
