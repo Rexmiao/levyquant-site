@@ -1,0 +1,66 @@
+# LévyQuant 总站规格
+
+更新：2026-11-28。状态：**首页原型，源码仓库 `Rexmiao/levyquant-site` 已建，网站尚未发布**。总站目前只做一个主页面。
+
+## 定位
+
+LévyQuant 是公益性质（开放、非商业）的量化研究平台，公开分享研究、交易策略、教学内容、量化系统和笔记。目前成员只有 Rexy (Runtian) Miao 一人，版式按多人设计。
+
+- 页面显示名写作 **LévyQuant**（é 带重音）；网址、路径、代码里用 ASCII `levyquant`。
+- 对外措辞用"open / non-commercial"，不写"non-profit organization"，除非已注册为非营利机构。
+- 每页页脚保留"仅供研究与教育，非投资建议"的声明。
+
+## 域名与托管
+
+总站用根域名 `levyquant.ai`，`www` 跳转到根域名。各产品留在自己的子域名，总站只做介绍和跳转。
+
+| 地址 | 内容 | 托管 | 状态（2026-11-28 查 Cloudflare） |
+| --- | --- | --- | --- |
+| `levyquant.ai` | 总站 | GitHub Pages（计划） | 无记录，待建 |
+| `rexy.levyquant.ai` | 个人主页 | GitHub Pages | 已上线 |
+| `daily.levyquant.ai` | 每日日报 | Hugging Face Space `levyquant-digest` | 已上线 |
+| `alphalab.levyquant.ai` | Alpha Lab | Hugging Face Space `alpha-trading-lab` | 已上线 |
+| `volatility.levyquant.ai` | Lévy Volatility Lab | Hugging Face Space `levy-volatility-lab` | 已上线 |
+| `pcr.levyquant.ai` | PCR Market Watch | Hugging Face Space | 未绑定；目前链接到个人站的项目页 |
+
+发布步骤（尚未执行，均需用户确认）：
+
+1. 源码放在公开仓库 `Rexmiao/levyquant-site`，网页文件在 `docs/`，Pages 发布源设为 `main` 分支的 `/docs`。`README.md` 和本规格在仓库根目录，不会出现在网站上。
+2. 先在仓库 Pages 设置里填自定义域名 `levyquant.ai`，并在 `docs/` 提交内容为 `levyquant.ai` 的 `CNAME` 文件。先在 GitHub 认领域名再改 DNS，避免域名被别人的 Pages 站点占用。
+3. 再用 `cf` CLI 在 Cloudflare 给根域名加 DNS-only 的四条 A 记录（185.199.108.153 至 185.199.111.153，执行前对照 GitHub 文档核对），`www` 加 CNAME 指向 `rexmiao.github.io`。证书签发后打开强制 HTTPS。
+4. 线上逐页核对后才算发布完成。
+
+## 栏目
+
+| 栏目 | 内容 | 现有可归入的内容 |
+| --- | --- | --- |
+| Research 研究 | 成型的研究长文 | Lévy/OU 波动率与美股对比、数据与方法、Data Sources & Research Workflow |
+| Strategies 策略 | 思路、结果、完整代码和参数 | GEX / Max Pain 框架、Alpha Lab 五分钟支撑阻力规则 |
+| Learn 教学 | 按学习路径排序 | Alpha Lab 教学指南 |
+| Systems 系统 | 工具、架构、源码 | 每日日报、Alpha Lab、Lévy Volatility Lab、PCR Market Watch |
+| Notes 笔记 | 带日期的短文和复盘 | Trading Reflections |
+| About 关于 | 使命、成员 | 成员卡片链接到各自个人页 |
+
+内容只保留一份正本。现有文章暂时留在 `rexy.levyquant.ai`，总站链接过去；是否迁移到总站待定。
+
+策略页统一模板：思路、规则、代码与参数、结果、结果性质（回测 / 模拟 / 实盘）、样本区间、已知局限。公开的代码仓库不得包含账户号、密钥或可反推账户的信息。
+
+## 设计
+
+- 沿用个人站的深蓝、薄荷绿、24 px 网格配色和 IBM Plex 字体，默认深色，可切换浅色（`localStorage` 键 `quant-theme`）。
+- 双语：默认英文，导航栏一个按钮切换中文（键 `lq-lang`，也支持 `?lang=zh`）。每段文字用 `<span lang="en">` 和 `<span lang="zh">` 成对书写。
+- 首页不放持续运行的动画，路径图是静态 SVG。
+- 手机宽度下导航换行，页面不出现横向滚动。
+
+## 文件
+
+- `docs/index.html`：首页，导航指向页内锚点，各区块再链接到实际所在的网页。
+- `docs/assets/site.css`、`docs/assets/site.js`、`docs/assets/favicon.svg`：样式、语言和主题切换、图标。`docs/.nojekyll` 关闭 Jekyll 处理。
+- 本地预览：用任意静态文件服务器直接服务 `docs/`（例如 `python -m http.server 4020 --directory docs`），无构建步骤。
+
+## 待定
+
+- 何时把栏目做成独立页面：等某类内容没有地方放时再加（最可能是策略和教学），届时再选静态生成器。
+- 现有文章是否从个人站迁到总站。
+- PCR 是否绑定 `pcr.levyquant.ai`。
+- 内容许可（倾向 CC BY-NC）与代码许可：未定，由所有者决定；决定前仓库默认保留所有权利。

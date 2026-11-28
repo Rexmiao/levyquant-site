@@ -1,0 +1,330 @@
+<!doctype html>
+<html lang="en" data-lang="en" data-theme="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>LévyQuant · Open quantitative research</title>
+    <meta
+      name="description"
+      content="LévyQuant is an open, non-commercial quantitative research platform: research, strategies with full code and parameters, education, systems, and notes."
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap"
+    />
+    <link rel="canonical" href="https://levyquant.ai/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="LévyQuant" />
+    <meta property="og:url" content="https://levyquant.ai/" />
+    <meta property="og:title" content="LévyQuant · Open quantitative research" />
+    <meta
+      property="og:description"
+      content="An open, non-commercial quantitative research platform: research, strategies with full code and parameters, education, systems, and notes."
+    />
+    <meta name="twitter:card" content="summary" />
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="assets/site.css" />
+    <script src="assets/site.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#main"><span lang="en">Skip to content</span><span lang="zh">跳到正文</span></a>
+
+    <header class="nav">
+      <div class="wrap">
+        <a class="brand" href="./" aria-label="LévyQuant"><b>Lévy</b>Quant</a>
+        <nav class="nav-links">
+          <a href="#research"><span lang="en">Research</span><span lang="zh">研究</span></a>
+          <a href="#strategies"><span lang="en">Strategies</span><span lang="zh">策略</span></a>
+          <a href="#learn"><span lang="en">Learn</span><span lang="zh">教学</span></a>
+          <a href="#systems"><span lang="en">Systems</span><span lang="zh">系统</span></a>
+          <a href="#notes"><span lang="en">Notes</span><span lang="zh">笔记</span></a>
+          <a href="#about"><span lang="en">About</span><span lang="zh">关于</span></a>
+        </nav>
+        <div class="controls">
+          <button id="lang-toggle" type="button" lang="zh-CN">中文</button>
+          <button id="theme-toggle" type="button">☀</button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <div class="hero">
+        <div class="wrap">
+          <p class="eyebrow">
+            <span lang="en">Open · Non-commercial · Reproducible</span>
+            <span lang="zh">开放 · 非商业 · 可复现</span>
+          </p>
+          <h1>
+            <span lang="en">Quantitative research, shared in the open.</span>
+            <span lang="zh">公开分享的量化研究。</span>
+          </h1>
+          <p class="lede">
+            <span lang="en"
+              >LévyQuant is an open, non-commercial quantitative research platform. We publish our research, our trading
+              strategies with full code and parameters, teaching material, the systems we build, and our working
+              notes.</span
+            >
+            <span lang="zh"
+              >LévyQuant 是一个公益性质（开放、非商业）的量化研究平台。我们公开自己的研究、附完整代码和参数的交易策略、教学内容、搭建的量化系统，以及日常笔记。</span
+            >
+          </p>
+          <div class="cta">
+            <a class="btn primary" href="https://daily.levyquant.ai/">
+              <span lang="en">Read the daily brief</span><span lang="zh">阅读每日日报</span>
+            </a>
+            <a class="btn" href="#systems">
+              <span lang="en">Explore the systems</span><span lang="zh">查看量化系统</span>
+            </a>
+          </div>
+
+          <svg class="path" viewBox="0 0 1000 150" aria-hidden="true">
+            <line class="base" x1="0" y1="118" x2="1000" y2="118" />
+            <polyline
+              class="line"
+              points="0,96 30,92 60,97 90,88 120,91 150,84 180,89 210,80 240,84 270,78 300,82"
+            />
+            <line class="jump" x1="300" y1="82" x2="300" y2="44" />
+            <polyline
+              class="line"
+              points="300,44 330,50 360,46 390,55 420,52 450,60 480,57 510,65 540,61 570,68 600,64 630,70"
+            />
+            <line class="jump" x1="630" y1="70" x2="630" y2="104" />
+            <polyline
+              class="line"
+              points="630,104 660,98 690,101 720,92 750,95 780,86 810,90 840,80 870,83 900,74 930,77 960,68 1000,64"
+            />
+            <circle class="dot" cx="300" cy="44" r="3.5" />
+            <circle class="dot" cx="630" cy="104" r="3.5" />
+          </svg>
+          <p class="caption">
+            <span lang="en">Illustration only: a path with jumps, the kind of process the name refers to.</span>
+            <span lang="zh">仅为示意：一条带跳跃的路径，名字里的 Lévy 指的就是这类过程。</span>
+          </p>
+        </div>
+      </div>
+
+      <section id="share">
+        <div class="wrap">
+          <p class="label"><span lang="en">What we share</span><span lang="zh">我们分享什么</span></p>
+          <h2><span lang="en">Five kinds of work, all public</span><span lang="zh">五类内容，全部公开</span></h2>
+          <div class="grid">
+            <a class="card" id="research" href="https://rexy.levyquant.ai/labs/levy-volatility/">
+              <div class="num">01</div>
+              <h3><span lang="en">Research</span><span lang="zh">研究</span></h3>
+              <p>
+                <span lang="en">Finished studies with the question, data, method, and result stated.</span>
+                <span lang="zh">成型的研究：写明问题、数据、方法和结论。</span>
+              </p>
+              <span class="host"><span lang="en">Volatility lab study →</span><span lang="zh">波动率实验室研究 →</span></span>
+            </a>
+            <a class="card" id="strategies" href="https://rexy.levyquant.ai/projects/trading-reflections/2026-11-27-gex-max-pain-framework/">
+              <div class="num">02</div>
+              <h3><span lang="en">Strategies</span><span lang="zh">策略</span></h3>
+              <p>
+                <span lang="en">The idea and the rules, with the code and parameters behind them. The first entry is a method note that links to its code.</span>
+                <span lang="zh">讲思路和规则，并附上背后的代码和参数。第一篇是方法笔记，文中链接到代码。</span>
+              </p>
+              <span class="host"><span lang="en">GEX and Max Pain method note →</span><span lang="zh">GEX 与 Max Pain 方法笔记 →</span></span>
+            </a>
+            <a class="card" id="learn" href="https://rexy.levyquant.ai/projects/alpha-lab/">
+              <div class="num">03</div>
+              <h3><span lang="en">Learn</span><span lang="zh">教学</span></h3>
+              <p>
+                <span lang="en">Teaching material arranged as a path, from first concepts onward.</span>
+                <span lang="zh">按学习路径编排的教学内容，从入门概念开始。</span>
+              </p>
+              <span class="host"><span lang="en">Alpha Lab guide and overview →</span><span lang="zh">Alpha Lab 指南与概览 →</span></span>
+            </a>
+            <a class="card" href="#systems">
+              <div class="num">04</div>
+              <h3><span lang="en">Systems</span><span lang="zh">系统</span></h3>
+              <p>
+                <span lang="en">The tools we run, how they are built, and their source.</span>
+                <span lang="zh">我们在用的工具、它们的搭建方式和源代码。</span>
+              </p>
+              <span class="host"><span lang="en">Four systems below ↓</span><span lang="zh">见下方四个系统 ↓</span></span>
+            </a>
+            <a class="card" href="#notes">
+              <div class="num">05</div>
+              <h3><span lang="en">Notes</span><span lang="zh">笔记</span></h3>
+              <p>
+                <span lang="en">Dated trade reviews and short working notes.</span>
+                <span lang="zh">带日期的交易复盘和简短的工作笔记。</span>
+              </p>
+              <span class="host"><span lang="en">Recent notes below ↓</span><span lang="zh">见下方最近更新 ↓</span></span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section id="systems">
+        <div class="wrap">
+          <p class="label"><span lang="en">Systems</span><span lang="zh">系统</span></p>
+          <h2><span lang="en">Available today</span><span lang="zh">目前可用的系统</span></h2>
+          <p class="intro">
+            <span lang="en">Three run at their own address under levyquant.ai and open in English or Chinese. PCR Market Watch is a downloadable bilingual app, linked here through its project page.</span>
+            <span lang="zh">其中三个在 levyquant.ai 下有自己的地址，支持中英文；PCR Market Watch 是可下载的中英双语本地应用，这里链接到它的项目页。</span>
+          </p>
+          <div class="grid">
+            <a class="card" href="https://daily.levyquant.ai/">
+              <span class="tag live"><span lang="en">Live</span><span lang="zh">在线</span></span>
+              <h3><span lang="en">Daily Brief</span><span lang="zh">每日日报</span></h3>
+              <p>
+                <span lang="en">A daily market-news digest with an archive and opt-in email delivery.</span>
+                <span lang="zh">每日市场新闻摘要，带往期归档，可自愿订阅邮件。</span>
+              </p>
+              <span class="host">daily.levyquant.ai</span>
+            </a>
+            <a class="card" href="https://alphalab.levyquant.ai/">
+              <span class="tag sim"><span lang="en">Simulated</span><span lang="zh">模拟</span></span>
+              <h3>Alpha Lab</h3>
+              <p>
+                <span lang="en"
+                  >A trading system in development: market data, signal capture, and simulated execution.</span
+                >
+                <span lang="zh">开发中的交易系统：行情数据、信号捕捉和模拟执行。</span>
+              </p>
+              <span class="host">alphalab.levyquant.ai</span>
+            </a>
+            <a class="card" href="https://volatility.levyquant.ai/">
+              <span class="tag live"><span lang="en">Live</span><span lang="zh">在线</span></span>
+              <h3>Lévy Volatility Lab</h3>
+              <p>
+                <span lang="en"
+                  >Gamma–OU volatility forecasts for USD/JPY and U.S. equities, compared with EWMA, HAR, and persistence benchmarks.</span
+                >
+                <span lang="zh">美元/日元和美股的 Gamma–OU 波动率预测，并与 EWMA、HAR、持续性基准对比。</span>
+              </p>
+              <span class="host">volatility.levyquant.ai</span>
+            </a>
+            <a class="card" href="https://rexy.levyquant.ai/projects/pcr-market-watch/">
+              <span class="tag live"><span lang="en">Released</span><span lang="zh">已发布</span></span>
+              <h3>PCR Market Watch</h3>
+              <p>
+                <span lang="en">A downloadable bilingual put/call-ratio dashboard for watching options positioning.</span>
+                <span lang="zh">可下载的中英双语 Put/Call 比率看板，用于观察期权持仓。</span>
+              </p>
+              <span class="host">rexy.levyquant.ai/projects/pcr-market-watch</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section id="principles">
+        <div class="wrap">
+          <p class="label"><span lang="en">How we publish</span><span lang="zh">发布原则</span></p>
+          <h2><span lang="en">Three commitments</span><span lang="zh">三条承诺</span></h2>
+          <div class="grid">
+            <div class="card">
+              <h3><span lang="en">Code and parameters included</span><span lang="zh">代码和参数一并公开</span></h3>
+              <p>
+                <span lang="en">A strategy page is complete only when someone else can rerun it.</span>
+                <span lang="zh">别人能照着重跑，一个策略页才算完整。</span>
+              </p>
+            </div>
+            <div class="card">
+              <h3><span lang="en">Results labeled by kind</span><span lang="zh">结果标明性质</span></h3>
+              <p>
+                <span lang="en"
+                  >Backtest, simulated, and live results are marked separately, with the sample period and known
+                  limits.</span
+                >
+                <span lang="zh">回测、模拟盘和实盘分开标注，并写明样本区间和已知局限。</span>
+              </p>
+            </div>
+            <div class="card">
+              <h3><span lang="en">Free to read</span><span lang="zh">免费阅读</span></h3>
+              <p>
+                <span lang="en">No paywall and no sign-in. Email is used only if you subscribe to the brief.</span>
+                <span lang="zh">没有付费墙，不需要登录。只有订阅日报时才会用到邮箱。</span>
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="notes">
+        <div class="wrap">
+          <p class="label"><span lang="en">Recent</span><span lang="zh">最近更新</span></p>
+          <h2><span lang="en">Research and notes</span><span lang="zh">研究与笔记</span></h2>
+          <ul class="list">
+            <li>
+              <time datetime="2026-11-27">2026-11-27</time>
+              <a href="https://rexy.levyquant.ai/projects/trading-reflections/2026-11-27-gex-max-pain-framework/">
+                <span lang="en">A GEX and Max Pain framework</span><span lang="zh">GEX 与 Max Pain 框架</span>
+              </a>
+            </li>
+            <li>
+              <time datetime="2026-11-27">2026-11-27</time>
+              <a href="https://rexy.levyquant.ai/projects/trading-reflections/2026-11-27-qqq-spy-0dte-execution/">
+                <span lang="en">QQQ and SPY 0DTE execution notes</span><span lang="zh">QQQ 与 SPY 0DTE 执行笔记</span>
+              </a>
+            </li>
+            <li>
+              <time datetime="2026-11-26">2026-11-26</time>
+              <a href="https://rexy.levyquant.ai/projects/trading-reflections/2026-11-26-sp500-put-hedge/">
+                <span lang="en">Position review of an S&amp;P 500 put hedge</span>
+                <span lang="zh">一笔标普 500 Put 对冲的仓位复盘</span>
+              </a>
+            </li>
+            <li>
+              <span class="kind"><span lang="en">Research</span><span lang="zh">研究</span></span>
+              <a href="https://rexy.levyquant.ai/projects/alpha-lab/data-workflow/">
+                <span lang="en">Data sources and research workflow</span><span lang="zh">数据来源与研究流程</span>
+              </a>
+            </li>
+            <li>
+              <span class="kind"><span lang="en">Research</span><span lang="zh">研究</span></span>
+              <a href="https://rexy.levyquant.ai/labs/levy-volatility/data-methodology/">
+                <span lang="en">Volatility lab: data and methodology</span><span lang="zh">波动率实验室：数据与方法</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="about">
+        <div class="wrap">
+          <p class="label"><span lang="en">About</span><span lang="zh">关于</span></p>
+          <h2><span lang="en">Who is behind it</span><span lang="zh">谁在做这件事</span></h2>
+          <p class="intro">
+            <span lang="en"
+              >LévyQuant is run as a non-commercial project. It sells nothing and manages no outside money.</span
+            >
+            <span lang="zh">LévyQuant 以非商业方式运作，不出售任何东西，也不管理外部资金。</span>
+          </p>
+          <a class="card person" href="https://rexy.levyquant.ai/">
+            <span class="tag"><span lang="en">Founder</span><span lang="zh">发起人</span></span>
+            <h3>Rexy (Runtian) Miao</h3>
+            <p>
+              <span lang="en"
+                >Ph.D. candidate in Applied Mathematics and Computational Science, University of Pennsylvania.</span
+              >
+              <span lang="zh">宾夕法尼亚大学应用数学与计算科学博士候选人。</span>
+            </p>
+            <span class="host">rexy.levyquant.ai</span>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="wrap">
+        <p>
+          <span lang="en"
+            >For research and education only. Nothing on this site is investment advice or an offer of any financial
+            product. Backtested and simulated results do not represent live trading.</span
+          >
+          <span lang="zh"
+            >仅供研究与教育使用。本站任何内容都不构成投资建议，也不是任何金融产品的要约。回测和模拟结果不代表实盘交易。</span
+          >
+        </p>
+        <p>
+          © 2026 LévyQuant ·
+          <a href="https://github.com/Rexmiao">GitHub</a> ·
+          <a href="https://huggingface.co/Rexymiao">Hugging Face</a>
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>
