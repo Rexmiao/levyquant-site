@@ -16,14 +16,14 @@ LévyQuant 是公益性质（开放、非商业）的量化研究平台，公开
 
 | 地址 | 内容 | 托管 | 状态（2026-11-28 查 Cloudflare） |
 | --- | --- | --- | --- |
-| `levyquant.ai` | 总站 | GitHub Pages（计划） | 无记录，待建 |
+| `levyquant.ai` | 总站 | GitHub Pages（`Rexmiao/levyquant-site`，`main` 分支 `/docs`） | 2026-11-28 已加四条 A 记录；`www` CNAME 指向 `rexmiao.github.io` |
 | `rexy.levyquant.ai` | 个人主页 | GitHub Pages | 已上线 |
 | `daily.levyquant.ai` | 每日日报 | Hugging Face Space `levyquant-digest` | 已上线 |
 | `alphalab.levyquant.ai` | Alpha Lab | Hugging Face Space `alpha-trading-lab` | 已上线 |
 | `volatility.levyquant.ai` | Lévy Volatility Lab | Hugging Face Space `levy-volatility-lab` | 已上线 |
 | `pcr.levyquant.ai` | PCR Market Watch | Hugging Face Space | 未绑定；目前链接到个人站的项目页 |
 
-发布步骤（尚未执行，均需用户确认）：
+发布步骤（2026-11-28 经用户确认后按此顺序执行）：
 
 1. 源码放在公开仓库 `Rexmiao/levyquant-site`，网页文件在 `docs/`，Pages 发布源设为 `main` 分支的 `/docs`。`README.md` 和本规格在仓库根目录，不会出现在网站上。
 2. 先在仓库 Pages 设置里填自定义域名 `levyquant.ai`，并在 `docs/` 提交内容为 `levyquant.ai` 的 `CNAME` 文件。先在 GitHub 认领域名再改 DNS，避免域名被别人的 Pages 站点占用。
@@ -45,6 +45,10 @@ LévyQuant 是公益性质（开放、非商业）的量化研究平台，公开
 
 策略页统一模板：思路、规则、代码与参数、结果、结果性质（回测 / 模拟 / 实盘）、样本区间、已知局限。公开的代码仓库不得包含账户号、密钥或可反推账户的信息。
 
+## 许可
+
+用户于 2026-11-28 决定：代码用 MIT（`LICENSE`），文字内容用 CC BY-NC 4.0（`LICENSE-CONTENT.md`）。页脚标明这两项许可。
+
 ## 设计
 
 - 沿用个人站的深蓝、薄荷绿、24 px 网格配色和 IBM Plex 字体，默认深色，可切换浅色（`localStorage` 键 `quant-theme`）。
@@ -63,4 +67,3 @@ LévyQuant 是公益性质（开放、非商业）的量化研究平台，公开
 - 何时把栏目做成独立页面：等某类内容没有地方放时再加（最可能是策略和教学），届时再选静态生成器。
 - 现有文章是否从个人站迁到总站。
 - PCR 是否绑定 `pcr.levyquant.ai`。
-- 内容许可（倾向 CC BY-NC）与代码许可：未定，由所有者决定；决定前仓库默认保留所有权利。
