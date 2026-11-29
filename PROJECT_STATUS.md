@@ -14,7 +14,7 @@ A single bilingual landing page for Lévy Quant, an open, non-commercial quantit
 - **Cloudflare DNS (zone `levyquant.ai`, all DNS only, not proxied)**:
   - four `A` records for the apex: `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`
   - `CNAME www` → `rexmiao.github.io`
-  - other records in the same zone belong to other projects: `rexy` → `rexmiao.github.io`; `daily`, `alphalab`, `volatility`, `trading`, `option-chain-watcher` → `hf.space`
+  - other records in the same zone belong to other projects: `rexy` → `rexmiao.github.io`; `daily`, `alphalab`, `volatility`, `trading`, `option-chain-watcher`, `research` → `hf.space`
 - **Licences**: code MIT (`LICENSE`), written content CC BY-NC 4.0 (`LICENSE-CONTENT.md`); the footer states both.
 
 ## What the page contains
@@ -30,6 +30,7 @@ Systems cards and where they link (all returned 200 on 2026-11-28):
 | Lévy Quant Trading System | `https://github.com/Rexmiao/levyquant-trading` and `https://trading.levyquant.ai/` (order desk and terminal demo) | Paper Only |
 | Lévy Volatility Lab | `https://volatility.levyquant.ai/` | Live |
 | PCR Market Watch | `https://option-chain-watcher.levyquant.ai/` | Live |
+| Research Desk | `https://research.levyquant.ai/` | Live (added 2026-11-29 by the Research Desk session with the user's agreement; checked live the same day) |
 
 The News section (last on the page) starts with the 2026-11-28 open-source release of the Trading System, then trade notes and research articles hosted on `rexy.levyquant.ai`.
 

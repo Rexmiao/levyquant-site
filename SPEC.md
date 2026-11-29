@@ -23,6 +23,7 @@ Lévy Quant 是公益性质（开放、非商业）的量化研究平台，公�
 | `volatility.levyquant.ai` | Lévy Volatility Lab | Hugging Face Space `levy-volatility-lab` | 已上线 |
 | `trading.levyquant.ai` | 交易系统下单台演示 | Hugging Face 静态 Space `levyquant-trading` | 2026-11-28 已上线 |
 | `option-chain-watcher.levyquant.ai` | PCR Market Watch | Hugging Face Space `pcr-market-watch` | 已上线（用户选定此域名，不是 pcr. 或 optionwatch.）；2026-11-28 核对数据接口全部 200，总站卡片已链接 |
+| `research.levyquant.ai` | Research Desk（研究台） | Hugging Face 静态 Space `levyquant-research-desk` | 2026-11-29 已上线；只供阅读的研究笔记站，分“定性研究”和“财报与行业研究”两栏，不能发起查询、不下单。总站卡片 2026-11-29 加入（用户同意），措辞不得写成投资建议或交易工具 |
 | — | 交易系统（LevyQuant Trading System） | 用户本机运行，连接 moomoo 模拟账户 | 无网址；开源仓库 <https://github.com/Rexmiao/levyquant-trading>（MIT，2026-11-28 公开）；演示页 <https://trading.levyquant.ai/>（Hugging Face 静态 Space `Rexymiao/levyquant-trading`，在浏览器里用虚构价格运行下单规则，无券商、账户或行情数据；用户 2026-11-28 选定子域名，CNAME 由交易系统会话添加）。卡片有"GitHub 源码"和"下单台与终端演示"两个链接（演示页 2026-11-28 加了浏览器内命令行终端；本机的 ui 控制面板只在 127.0.0.1 运行，不得写成在线功能），并注明演示不是交易记录。卡片只写"仅模拟盘、未实现实盘、模拟账户上仅完成一笔限价单下单/回读/撤单，其余离线测试"，不得写成实盘或盈利系统；CI 结果出来前不加测试徽章 |
 
 发布步骤（2026-11-28 经用户确认后按此顺序执行）：
@@ -39,7 +40,7 @@ Lévy Quant 是公益性质（开放、非商业）的量化研究平台，公�
 | Research 研究 | 成型的研究长文 | Lévy/OU 波动率与美股对比、数据与方法、Data Sources & Research Workflow |
 | Strategies 策略 | 思路、结果、完整代码和参数 | GEX / Max Pain 框架、Alpha Lab 五分钟支撑阻力规则 |
 | Learn 教学 | 按学习路径排序 | Alpha Lab 训练指南，2026-11-28 起在 Research Lab 内：<https://alphalab.levyquant.ai/?view=guide>；"教学"卡片链接到这里 |
-| Systems 系统 | 工具、架构、源码 | 每日日报、Alpha Lab、交易系统、Lévy Volatility Lab、PCR Market Watch |
+| Systems 系统 | 工具、架构、源码 | 每日日报、Alpha Lab、交易系统、Lévy Volatility Lab、PCR Market Watch、Research Desk |
 | Notes 笔记 | 带日期的短文和复盘 | Trading Reflections |
 | About 关于 | 使命、成员 | 成员卡片链接到各自个人页 |
 
