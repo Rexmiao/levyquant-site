@@ -19,7 +19,7 @@ A single bilingual landing page for Lévy Quant, an open, non-commercial quantit
 
 ## What the page contains
 
-Sections in order: hero (with animation), "Why Lévy Quant" (Paul Lévy, Lévy processes and the Lévy–Itô decomposition, Lévy-based models in finance, link to the Volatility Lab; fact-checked against standard references), "Five Kinds of Work" (Research, Strategies, Learn, Systems, Notes), Systems, How We Publish, About, News. Navigation follows the same order and ends with About and News.
+Sections in order: hero (with animation), "Why Lévy Quant" (Paul Lévy, Lévy processes and the Lévy–Itô decomposition, Lévy-based models in finance, link to the Volatility Lab; fact-checked against standard references), "Five Kinds of Work" (Research, Strategies, Learn, Systems, Notes), Systems, Investment Research, How We Publish, About, News. Navigation follows the same order and ends with About and News.
 
 Systems cards and where they link (all returned 200 on 2026-11-28):
 
@@ -30,9 +30,16 @@ Systems cards and where they link (all returned 200 on 2026-11-28):
 | Lévy Quant Trading System | `https://github.com/Rexmiao/levyquant-trading` and `https://trading.levyquant.ai/` (order desk and terminal demo) | Paper Only |
 | Lévy Volatility Lab | `https://volatility.levyquant.ai/` | Live |
 | PCR Market Watch | `https://option-chain-watcher.levyquant.ai/` | Live |
-| Research Desk | `https://research.levyquant.ai/` | Live (added 2026-11-29 by the Research Desk session with the user's agreement; checked live the same day) |
 
-The News section (last on the page) starts with the 2026-11-28 open-source release of the Trading System, then trade notes and research articles hosted on `rexy.levyquant.ai`.
+On 2026-11-29, at the user's request, the Research Desk card moved out of Systems into a new **Investment Research (投研)** section placed after Systems and before How We Publish (navigation follows). Its cards:
+
+| Card | Link | Tag |
+| --- | --- | --- |
+| Research Desk | `https://research.levyquant.ai/` | Live |
+| Earnings and Sector Research | `https://research.levyquant.ai/#equity` and `https://github.com/Rexmiao/equity-research` | Live |
+| Alpha Lab Research Index | `https://github.com/Rexmiao/alpha-trading-lab/blob/main/docs/research/README.md` | Research Records |
+
+The News section (last on the page) starts with the 2026-11-29 Research Desk launch (with earnings and sector research), then the 2026-11-28 open-source release of the Trading System, then trade notes and research articles hosted on `rexy.levyquant.ai`.
 
 ## Done on 2026-11-28
 

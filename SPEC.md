@@ -40,7 +40,8 @@ Lévy Quant 是公益性质（开放、非商业）的量化研究平台，公�
 | Research 研究 | 成型的研究长文 | Lévy/OU 波动率与美股对比、数据与方法、Data Sources & Research Workflow |
 | Strategies 策略 | 思路、结果、完整代码和参数 | GEX / Max Pain 框架、Alpha Lab 五分钟支撑阻力规则 |
 | Learn 教学 | 按学习路径排序 | Alpha Lab 训练指南，2026-11-28 起在 Research Lab 内：<https://alphalab.levyquant.ai/?view=guide>；"教学"卡片链接到这里 |
-| Systems 系统 | 工具、架构、源码 | 每日日报、Alpha Lab、交易系统、Lévy Volatility Lab、PCR Market Watch、Research Desk |
+| Systems 系统 | 工具、架构、源码 | 每日日报、Alpha Lab、交易系统、Lévy Volatility Lab、PCR Market Watch |
+| Investment Research 投研 | 公司、行业、市场研究；只供阅读，不给评级、目标价或买卖指令 | 2026-11-29 用户要求单独成栏（位于“系统”之后、“发布原则”之前，导航同序）：Research Desk（研究台，原在系统栏，移到这里）、财报与行业研究（`research.levyquant.ai/#equity` 与 `github.com/Rexmiao/equity-research`）、Alpha Lab 研究目录（`alpha-trading-lab` 仓库 `docs/research/README.md`） |
 | Notes 笔记 | 带日期的短文和复盘 | Trading Reflections |
 | About 关于 | 使命、成员 | 成员卡片链接到各自个人页 |
 
