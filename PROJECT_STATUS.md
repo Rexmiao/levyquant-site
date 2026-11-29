@@ -55,6 +55,8 @@ The News section (last on the page) starts with the 2026-11-29 Research Desk lau
 
 - Language follows the user's cross-project rule (in `D:\Dropbox\Agent-Coordinator\AGENTS.md`): every new visit opens in English regardless of browser language; Chinese lasts only for the current tab's visit (`sessionStorage`), so closing the tab and returning shows English; the old permanent `localStorage` key is cleared on load. The 中文 text button became an EN | 中 slider (`role="switch"`), as the cross-project slider rule requires.
 
+- Added "What the Name Means" at the end of "Why Lévy Quant": a gravity-orbits animation with heavy-tailed radial jumps (`docs/assets/orbits.js`, host `[data-orbits]`) and three cards on the surname Lévy, the Genesis story of Levi, and "volatility" from Latin *volare* meeting Mandelbrot's "Lévy flights". The copy was checked by three independent reviewers (Hebrew/Bible, Latin/maths, Chinese wording plus an adversarial pass) and corrected: Leviathan's origin is uncertain and only linked by wording, Levites got towns but no tribal territory, the é marks vowel quality, not stress. Keep those hedges if editing.
+
 ## Open items
 
 - **"Learn" card**: done 2026-11-28, now points to the training guide inside the Research Lab, `https://alphalab.levyquant.ai/?view=guide`.
@@ -71,6 +73,7 @@ The News section (last on the page) starts with the 2026-11-29 Research Desk lau
 - `docs/index.html`: the whole page. Every visible string is a pair of `<span lang="en">` and `<span lang="zh">`.
 - `docs/assets/site.css`: palette tokens, layout, animation hosts, title-case-independent styles.
 - `docs/assets/site.js`: language slider (EN | 中; `sessionStorage` key `lq-lang`, also `?lang=zh`; clears the old `localStorage` key `lq-lang`) and theme switch (`sessionStorage` key `lq-theme`; clears the old `localStorage` key `quant-theme`).
+- `docs/assets/orbits.js`: the orbits-and-jumps figure in "What the Name Means".
 - `docs/assets/hero.js`: canvas animation. Hosts are elements with `data-backdrop="hero"` or `"torus"`.
 - `SPEC.md`: rules and decisions (domain table, wording rules, design rules).
 
@@ -89,7 +92,7 @@ The GitHub CLI token is a fine-grained token limited to selected repositories. I
 
 ## Pitfalls
 
-- **Asset versions**: `index.html` loads CSS/JS with `?v=20261129a`. Bump the suffix whenever any of the three files changes; otherwise returning visitors get new HTML with old CSS for up to 10 minutes (GitHub Pages cache).
+- **Asset versions**: `index.html` loads CSS/JS with `?v=` suffixes (now `20261129b`; `orbits.js` is `20261129c`). Bump the suffix whenever any of the three files changes; otherwise returning visitors get new HTML with old CSS for up to 10 minutes (GitHub Pages cache).
 - **Language rule and buttons**: the CSS that hides the other language excludes `button` (the old text button carried a `lang` attribute and vanished without it). Do not put `lang` on the slider's "EN" / "中" labels, or that rule hides them.
 - **Language persistence**: never store the language in `localStorage`, cookies or anywhere that outlives the tab; the user wants English on every new visit.
 - **Card grid specificity**: `.grid` is defined after `.systems-grid`; the systems rule is written `.grid.systems-grid` so it wins.
