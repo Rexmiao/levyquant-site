@@ -1,6 +1,15 @@
 # Lévy Quant hub: project status
 
-Last updated: 2026-11-28 (America/New_York). Written by the Claude session "Lévy Quant 总站主页" for whoever opens this project next (Codex or Claude). Everything below was checked on that date unless marked otherwise. For the detailed rules, read `SPEC.md` (Chinese).
+Last updated: 2026-11-29 (America/New_York). Written by the Claude session "Lévy Quant 总站主页" for whoever opens this project next (Codex or Claude); the user is handing the hub over to Codex. Everything below was checked on the date given unless marked otherwise.
+
+## Handoff summary (2026-11-29)
+
+- **Current live version**: `main` at `b806972`; <https://levyquant.ai/> serves it, and the live `index.html`, `site.css`, `site.js`, `hero.js` and `orbits.js` were compared byte for byte with this folder. No push is pending; this folder matches the repository except for this status file.
+- **Today's hub commits**: `eeb1a1e` (status files public), `9505fed` (English-by-default language rule and EN | 中 slider), `b806972` ("What the Name Means" with the orbits animation). Other sessions pushed in between (for example `cdacfa4`), so always fetch and check the parent before committing.
+- **Cross-project rules added today** (with the user's consent) to `D:\Dropbox\Agent-Coordinator\AGENTS.md`: (1) every Lévy Quant page opens in English on every new visit; Chinese lasts only for the tab's visit (`sessionStorage`), and old permanent keys are cleared; (2) every Lévy Quant product uses the hub's `docs/assets/favicon.svg` copied byte for byte as its tab icon (the personal site keeps its T-rex).
+- **Rollout across sites**: this session checked the language rule live, with a close-and-reopen test, on the hub, Research Desk, Daily, Trading Reflections, PCR, the Trading demo and Alpha Lab. It also checked the icon on the hub, Research Desk, Alpha Lab, Daily, PCR and the Volatility page on rexy. The coordinator's `STATUS.md` reports the Volatility Lab on HF and the Trading System icon as finished and verified as well. Alpha Lab's slider was changed to EN on the left at the user's request (Alpha Lab commit `9c2c723`, HF Space `92f3af0`), and this session checked it live on alphalab.levyquant.ai and rexy.levyquant.ai/alpha-trading-lab/.
+- **Forwarded, not done here**: the user asked for the Research Desk ticker chips to become a search box; that went to the Research Desk session. The coordinator's `STATUS.md` now lists in-site search on research.levyquant.ai; check there rather than here.
+- **Not tested on the hub**: the reduced-motion still frame of `orbits.js`, real CPU use of the two animations, screen readers, access from mainland China, and the light theme of the Investment Research section. For the detailed rules, read `SPEC.md` (Chinese).
 
 ## What this is
 
@@ -9,7 +18,7 @@ A single bilingual landing page for Lévy Quant, an open, non-commercial quantit
 ## Live setup (verified 2026-11-28)
 
 - **Site**: <https://levyquant.ai/> returns 200. `http://levyquant.ai/` and `https://www.levyquant.ai/` redirect (301) to `https://levyquant.ai/`.
-- **Repository**: public `Rexmiao/levyquant-site`, branch `main`. Remote head before the commit that added this file: `a5b7776`.
+- **Repository**: public `Rexmiao/levyquant-site`, branch `main`. Remote head on 2026-11-29: `b806972`.
 - **GitHub Pages**: deploy from branch `main`, folder `/docs`; custom domain `levyquant.ai`; certificate issued; Enforce HTTPS on; status `built`. `docs/CNAME` contains `levyquant.ai`, `docs/.nojekyll` disables Jekyll.
 - **Cloudflare DNS (zone `levyquant.ai`, all DNS only, not proxied)**:
   - four `A` records for the apex: `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`
