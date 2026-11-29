@@ -169,6 +169,57 @@ a:hover {
   color: var(--accent);
 }
 
+/* Language slider: EN on the left, 中 on the right; the active side is highlighted. */
+.controls .lang-switch {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.25rem 0.55rem;
+  line-height: 1;
+}
+
+.ls-opt {
+  color: var(--text-light);
+  transition: color 0.2s;
+}
+
+html[data-lang="en"] .ls-en,
+html[data-lang="zh"] .ls-zh {
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.ls-track {
+  position: relative;
+  width: 1.9rem;
+  height: 1rem;
+  border-radius: 999px;
+  background: var(--card);
+  border: 1px solid var(--divider);
+}
+
+.ls-thumb {
+  position: absolute;
+  top: 1px;
+  left: 1px;
+  width: calc(1rem - 4px);
+  height: calc(1rem - 4px);
+  border-radius: 50%;
+  background: var(--accent);
+  transition: transform 0.2s;
+}
+
+.lang-switch[aria-checked="true"] .ls-thumb {
+  transform: translateX(0.9rem);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ls-opt,
+  .ls-thumb {
+    transition: none;
+  }
+}
+
 /* Hero */
 .hero {
   padding: 4.5rem 0 3rem;

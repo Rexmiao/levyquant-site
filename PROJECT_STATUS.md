@@ -51,6 +51,10 @@ The News section (last on the page) starts with the 2026-11-29 Research Desk lau
 - Added the "Why Lévy Quant" section after the hero (commit `0a7a7c8`); its claims were checked by four independent reviewers (history, mathematics, finance, Chinese wording) and corrected, e.g. the only continuous Lévy process is Brownian motion with drift.
 - Every other Lévy Quant site now links back to `https://levyquant.ai/` (personal site, Volatility Lab, daily brief, Alpha Lab, PCR, trading demo). Those changes were made in their own sessions; this session checked each one live.
 
+## Done on 2026-11-29
+
+- Language follows the user's cross-project rule (in `D:\Dropbox\Agent-Coordinator\AGENTS.md`): every new visit opens in English regardless of browser language; Chinese lasts only for the current tab's visit (`sessionStorage`), so closing the tab and returning shows English; the old permanent `localStorage` key is cleared on load. The 中文 text button became an EN | 中 slider (`role="switch"`), as the cross-project slider rule requires.
+
 ## Open items
 
 - **"Learn" card**: done 2026-11-28, now points to the training guide inside the Research Lab, `https://alphalab.levyquant.ai/?view=guide`.
@@ -66,7 +70,7 @@ The News section (last on the page) starts with the 2026-11-29 Research Desk lau
 
 - `docs/index.html`: the whole page. Every visible string is a pair of `<span lang="en">` and `<span lang="zh">`.
 - `docs/assets/site.css`: palette tokens, layout, animation hosts, title-case-independent styles.
-- `docs/assets/site.js`: language switch (`localStorage` key `lq-lang`, also `?lang=zh`) and theme switch (`sessionStorage` key `lq-theme`; clears the old `localStorage` key `quant-theme`).
+- `docs/assets/site.js`: language slider (EN | 中; `sessionStorage` key `lq-lang`, also `?lang=zh`; clears the old `localStorage` key `lq-lang`) and theme switch (`sessionStorage` key `lq-theme`; clears the old `localStorage` key `quant-theme`).
 - `docs/assets/hero.js`: canvas animation. Hosts are elements with `data-backdrop="hero"` or `"torus"`.
 - `SPEC.md`: rules and decisions (domain table, wording rules, design rules).
 
@@ -85,8 +89,9 @@ The GitHub CLI token is a fine-grained token limited to selected repositories. I
 
 ## Pitfalls
 
-- **Asset versions**: `index.html` loads CSS/JS with `?v=20261128j`. Bump the suffix whenever any of the three files changes; otherwise returning visitors get new HTML with old CSS for up to 10 minutes (GitHub Pages cache).
-- **Language rule and buttons**: the CSS that hides the other language must exclude `button`, because the language button carries the `lang` of the language it names. Without the exclusion the "EN" button vanished in Chinese mode.
+- **Asset versions**: `index.html` loads CSS/JS with `?v=20261129a`. Bump the suffix whenever any of the three files changes; otherwise returning visitors get new HTML with old CSS for up to 10 minutes (GitHub Pages cache).
+- **Language rule and buttons**: the CSS that hides the other language excludes `button` (the old text button carried a `lang` attribute and vanished without it). Do not put `lang` on the slider's "EN" / "中" labels, or that rule hides them.
+- **Language persistence**: never store the language in `localStorage`, cookies or anywhere that outlives the tab; the user wants English on every new visit.
 - **Card grid specificity**: `.grid` is defined after `.systems-grid`; the systems rule is written `.grid.systems-grid` so it wins.
 - **Light-mode animation**: `hero.js` draws at strength 1.7 in light mode; lower values are hard to see on the light background.
 - **Hidden browser pane**: when the in-app browser pane is hidden, the page reports a 0 px window, fake horizontal overflow (246 px) and half-finished entrance animations. Re-check at a real width before treating these as bugs.

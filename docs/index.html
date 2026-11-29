@@ -23,9 +23,9 @@
     />
     <meta name="twitter:card" content="summary" />
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
-    <link rel="stylesheet" href="assets/site.css?v=20261128j" />
-    <script src="assets/site.js?v=20261128j"></script>
-    <script src="assets/hero.js?v=20261128j" defer></script>
+    <link rel="stylesheet" href="assets/site.css?v=20261129a" />
+    <script src="assets/site.js?v=20261129a"></script>
+    <script src="assets/hero.js?v=20261129a" defer></script>
   </head>
   <body>
     <a class="skip" href="#main"><span lang="en">Skip to Content</span><span lang="zh">跳到正文</span></a>
@@ -43,7 +43,11 @@
           <a href="#notes"><span lang="en">News</span><span lang="zh">动态</span></a>
         </nav>
         <div class="controls">
-          <button id="lang-toggle" type="button" lang="zh-CN">中文</button>
+          <button id="lang-toggle" class="lang-switch" type="button" role="switch" aria-checked="false" aria-label="中文 / Chinese">
+            <span class="ls-opt ls-en" aria-hidden="true">EN</span>
+            <span class="ls-track" aria-hidden="true"><span class="ls-thumb"></span></span>
+            <span class="ls-opt ls-zh" aria-hidden="true">中</span>
+          </button>
           <button id="theme-toggle" type="button">☀</button>
         </div>
       </div>
