@@ -83,6 +83,9 @@
             <a class="btn" href="#systems">
               <span lang="en">Explore the Systems</span><span lang="zh">查看量化系统</span>
             </a>
+            <a class="btn" href="https://research.levyquant.ai/">
+              <span lang="en">Open the Research Desk</span><span lang="zh">进入研究台</span>
+            </a>
           </div>
           </div>
           <div class="hero-torus" data-backdrop="torus" aria-hidden="true"></div>
@@ -325,19 +328,21 @@
               <span class="tag live"><span lang="en">Live</span><span lang="zh">在线</span></span>
               <h3><span lang="en">Daily Brief</span><span lang="zh">每日日报</span></h3>
               <p>
-                <span lang="en">A daily market-news digest with an archive and opt-in email delivery.</span>
-                <span lang="zh">每日市场新闻摘要，带往期归档，可自愿订阅邮件。</span>
+                <span lang="en">A daily market-news digest with an archive, a market calendar of key dates, and opt-in email delivery.</span>
+                <span lang="zh">每日市场新闻摘要，带往期归档和关键日期的市场日历，可自愿订阅邮件。</span>
               </p>
               <span class="host">daily.levyquant.ai</span>
             </a>
             <a class="card" href="https://alphalab.levyquant.ai/">
-              <span class="tag sim"><span lang="en">Simulated</span><span lang="zh">模拟</span></span>
+              <span class="tag sim"><span lang="en">Research</span><span lang="zh">研究</span></span>
               <h3>Alpha Lab</h3>
               <p>
                 <span lang="en"
-                  >A trading system in development: market data, signal capture, and simulated execution.</span
+                  >A quantitative research workbench with eight studies: AI alpha models, momentum and trend, Beta,
+                  support and resistance, options structure, premarket moves, and weekend readings. Research and
+                  simulation only; it connects to no broker.</span
                 >
-                <span lang="zh">开发中的交易系统：行情数据、信号捕捉和模拟执行。</span>
+                <span lang="zh">量化研究工作台，含八个研究专题：AI alpha 模型、动量与趋势、Beta、支撑与阻力、期权结构、盘前与开盘下探、周末读数。仅做研究与模拟，不连接券商。</span>
               </p>
               <span class="host">alphalab.levyquant.ai</span>
             </a>
@@ -348,11 +353,14 @@
                 <span lang="en"
                   >A local back end for U.S. stocks that runs on your own computer against a moomoo paper account:
                   5-minute signals, risk limits, orders, and reconciliation of every order. Live trading is not
-                  implemented. On the paper account, one limit order has been placed, read back, and cancelled so far;
-                  everything else is tested offline.</span
+                  implemented. On November 30 it ran its first full session on the paper account, where one scheduled
+                  limit order was filled by the simulator; no sell has been made and no stop has fired yet. Added that
+                  day: stops on held shares by price or by maximum loss, kept across days and settable from the phone
+                  (watched by the program, not held at the broker), same-day scheduled orders, quote recording, a
+                  daily review, and fill-quality analysis.</span
                 >
                 <span lang="zh"
-                  >在你自己电脑上运行的美股交易后端，连接 moomoo 模拟账户：5 分钟信号、风控限额、下单，以及每笔订单的对账。未实现实盘交易。目前在模拟账户上只完成过一笔限价单的下单、回读和撤单，其余功能都是离线测试。</span
+                  >在你自己电脑上运行的美股交易后端，连接 moomoo 模拟账户：5 分钟信号、风控限额、下单，以及每笔订单的对账。未实现实盘交易。11 月 30 日在模拟账户上跑完第一个完整交易时段，一笔定时限价单由模拟盘成交；目前还没有卖出，止损也没有触发过。当天新增：按价格或最大亏损设置的持仓止损（跨日有效，可在手机上设置，由程序盯盘、不挂在券商）、当天定时下单、报价记录、每日复盘和成交质量分析。</span
                 >
               </p>
               <span class="card-links">
@@ -383,8 +391,8 @@
               <span class="tag live"><span lang="en">Live</span><span lang="zh">在线</span></span>
               <h3>PCR Market Watch</h3>
               <p>
-                <span lang="en">A bilingual put/call-ratio dashboard for U.S. options: daily Cboe ratios, rolling trends, and open-interest composition for a watchlist.</span>
-                <span lang="zh">中英双语的美股期权 Put/Call 比率看板：每日 Cboe 比率、滚动趋势，以及自选股的未平仓结构。</span>
+                <span lang="en">A bilingual put/call-ratio dashboard for U.S. options: daily Cboe ratios, rolling trends, and open-interest composition for a watchlist, plus an event calendar (FOMC, CPI, jobs, earnings) with key events listed under the charts.</span>
+                <span lang="zh">中英双语的美股期权 Put/Call 比率看板：每日 Cboe 比率、滚动趋势、自选股的未平仓结构，以及事件日历（FOMC、CPI、就业、财报等），走势图下方列出区间内的重要事件。</span>
               </p>
               <span class="host">option-chain-watcher.levyquant.ai</span>
             </a>
@@ -405,8 +413,8 @@
               <span class="tag live"><span lang="en">Live</span><span lang="zh">在线</span></span>
               <h3><span lang="en">Research Desk</span><span lang="zh">研究台</span></h3>
               <p>
-                <span lang="en">The reading room for all of it: short qualitative notes drafted by AI research agents and checked before publication, plus the earnings and sector reports. It runs no queries and places no orders.</span>
-                <span lang="zh">所有研究的阅读入口：由 AI 研究代理起草、公开前经过核对的定性短笔记，以及财报与行业报告。不能发起查询，也不下单。</span>
+                <span lang="en">The reading room for all of it: notes in Chinese and English, checked before publication, from company snapshots (NVDA, MU, AMD, GOOGL, NBIS, SNDK) and an AVGO earnings preview to macro notes on Treasury yields and credit; plus the earnings and sector reports and three research skills free to download. It runs no queries and places no orders.</span>
+                <span lang="zh">所有研究的阅读入口：中英双语、公开前经过核对的笔记，从公司速览（NVDA、MU、AMD、GOOGL、NBIS、SNDK）和博通财报前瞻，到美债收益率与信用的宏观笔记；另有财报与行业报告，以及三个可免费下载的研究技能。不能发起查询，也不下单。</span>
               </p>
               <span class="host">research.levyquant.ai</span>
             </a>
@@ -414,8 +422,8 @@
               <span class="tag live"><span lang="en">Live</span><span lang="zh">在线</span></span>
               <h3><span lang="en">Earnings and Sector Research</span><span lang="zh">财报与行业研究</span></h3>
               <p>
-                <span lang="en">Quarterly earnings analyses and sector overviews built from company filings. The first three: a memory-chip sector overview (HBM, DRAM, NAND), Micron FQ4 FY2026, and NVIDIA Q3 FY2027.</span>
-                <span lang="zh">根据公司公开申报写的季度财报分析和行业概览。首批三篇：存储芯片行业概览（HBM、DRAM、NAND）、美光 FY2026 第四财季、英伟达 FY2027 第三财季。</span>
+                <span lang="en">Quarterly earnings analyses and sector overviews built from company filings. So far: a memory-chip sector overview (HBM, DRAM, NAND), Micron FQ4 FY2026, and NVIDIA Q3 FY2027.</span>
+                <span lang="zh">根据公司公开申报写的季度财报分析和行业概览。目前三篇：存储芯片行业概览（HBM、DRAM、NAND）、美光 FY2026 第四财季、英伟达 FY2027 第三财季。</span>
               </p>
               <span class="card-links">
                 <a href="https://research.levyquant.ai/#equity"
@@ -501,6 +509,36 @@
           <p class="label"><span lang="en">News</span><span lang="zh">动态</span></p>
           <h2><span lang="en">Releases, Research and Notes</span><span lang="zh">发布、研究与笔记</span></h2>
           <ul class="list">
+            <li>
+              <time datetime="2026-11-30">2026-11-30</time>
+              <span class="announce-tag"><span lang="en">Update</span><span lang="zh">更新</span></span>
+              <a href="https://github.com/Rexmiao/levyquant-trading/blob/main/docs/VALIDATION.md">
+                <span lang="en">Trading System: First Full Paper Session, and Stops on Held Shares (Paper Only)</span>
+                <span lang="zh">交易系统：跑完第一个完整模拟交易时段，新增持仓止损（仅模拟盘）</span>
+              </a>
+            </li>
+            <li>
+              <time datetime="2026-11-30">2026-11-30</time>
+              <span class="announce-tag"><span lang="en">New</span><span lang="zh">新上线</span></span>
+              <a href="https://option-chain-watcher.levyquant.ai/event-calendar.html">
+                <span lang="en">PCR Market Watch Adds an Event Calendar, with Key Events Under the Charts</span>
+                <span lang="zh">PCR Market Watch 上线事件日历，走势图下方列出重要事件</span>
+              </a>
+            </li>
+            <li>
+              <time datetime="2026-11-30">2026-11-30</time>
+              <a href="https://research.levyquant.ai/">
+                <span lang="en">Research Desk: Treasury Yields and Credit, plus NBIS, GOOGL and SNDK Snapshots</span>
+                <span lang="zh">研究台：美债收益率与信用研究，以及 NBIS、GOOGL、SNDK 三篇公司速览</span>
+              </a>
+            </li>
+            <li>
+              <time datetime="2026-11-30">2026-11-30</time>
+              <a href="https://rexy.levyquant.ai/projects/trading-reflections/">
+                <span lang="en">Four New Trading Reflections: Kelly Sizing, the Tech Pullback, a 2027 Framework, and Howard Marks</span>
+                <span lang="zh">四篇新的交易复盘：凯利定仓、科技股回调、2027 年框架、霍华德·马克斯</span>
+              </a>
+            </li>
             <li>
               <time datetime="2026-11-29">2026-11-29</time>
               <span class="announce-tag"><span lang="en">New</span><span lang="zh">新上线</span></span>
