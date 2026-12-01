@@ -84,7 +84,8 @@ The News section (last on the page) starts with the 2026-11-29 Research Desk lau
 ## Done on 2026-12-01
 
 - Strategies card now links two notes: the GEX and Max Pain method note and the Kelly sizing note (commit `f4b70dd`).
-- At the user's request, merged "Why Lévy Quant" and "What the Name Means" into one section: intro, the orbits figure (now spanning the whole frame), three short equal-length cards in one row (the name, what a Lévy process is, volatility and Lévy flights), the formula strip and the closing paragraph. The user found six cards too long for background; keep it short. Asset versions: `site.css` and `orbits.js` at `20261201a`.
+- At the user's request, merged "Why Lévy Quant" and "What the Name Means" into one section: intro, the orbits figure (now spanning the whole frame), three short equal-length cards in one row (the name, what a Lévy process is, volatility and Lévy flights), the formula strip and the closing paragraph. The user found six cards too long for background; keep it short. Asset versions: `site.css` at `20261201b`, `orbits.js` at `20261201a`.
+- The Lévy–Itô formula is set in a math font (`.formula .math`), written Xₜ = bt + σWₜ + Jₜ, because subscripts in the monospace italic crowded the letters.
 
 ## Open items
 

@@ -498,6 +498,30 @@ a.card:focus-visible {
   font-style: italic;
 }
 
+/* The formula itself in a math face: upright operators, italic symbols,
+   subscripts set low and clear of the letter, on one baseline. */
+.formula .math {
+  display: block;
+  font-family: "Cambria Math", "STIX Two Math", "Latin Modern Math", "Times New Roman", serif;
+  font-size: 1.4rem;
+  line-height: 1.5;
+  letter-spacing: 0;
+  word-spacing: 0.12em;
+}
+
+.formula .math var {
+  font-family: inherit;
+  padding-right: 0.02em;
+}
+
+.formula .math sub {
+  font-size: 0.68em;
+  line-height: 0;
+  vertical-align: -0.32em;
+  margin-left: 0.03em;
+  font-style: italic;
+}
+
 .formula .term-note {
   display: block;
   margin-top: 0.45rem;
