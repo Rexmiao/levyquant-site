@@ -72,11 +72,12 @@
     this.canvas.style.width = this.width + "px";
     this.canvas.style.height = this.height + "px";
     this.ctx.setTransform(ratio, 0, 0, ratio, 0, 0);
-    // The orbital plane is drawn tilted: a wide, flat ellipse.
+    // The orbital plane is drawn tilted: a wide, flat ellipse that spans the
+    // whole frame, edge to edge.
     this.cx = this.width / 2;
     this.cy = this.height / 2;
-    this.ax = Math.min(this.width * 0.47, this.height * 1.9);
-    this.ay = this.height * 0.4;
+    this.ax = this.width * 0.49;
+    this.ay = this.height * 0.46;
   };
 
   Orbits.prototype.circular = function (p, r, angle) {
@@ -94,7 +95,8 @@
     this.particles = [];
     for (var i = 0; i < n; i++) {
       var p = { dir: 1, size: rand(1.1, 2.1) };
-      this.circular(p, rand(0.16, 0.95));
+      // sqrt spreads the particles evenly over the disc, out to its rim
+      this.circular(p, Math.sqrt(rand(0.04, 0.95)));
       this.particles.push(p);
     }
   };
@@ -112,7 +114,7 @@
         p.x += p.vx * h;
         p.y += p.vy * h;
         var r = Math.sqrt(p.x * p.x + p.y * p.y);
-        if (r > 1.25 || r < 0.08) this.circular(p, rand(0.25, 0.9));
+        if (r > 1.25 || r < 0.08) this.circular(p, Math.sqrt(rand(0.06, 0.92)));
       }
     }
     for (var j = 0; j < this.particles.length; j++) {
@@ -154,7 +156,7 @@
     ctx.strokeStyle = c.divider;
     ctx.globalAlpha = 0.5;
     ctx.lineWidth = 1;
-    [0.3, 0.55, 0.8].forEach(function (g) {
+    [0.3, 0.55, 0.8, 0.98].forEach(function (g) {
       ctx.beginPath();
       ctx.ellipse(this.cx, this.cy, g * this.ax, g * this.ay, 0, 0, 2 * Math.PI);
       ctx.stroke();

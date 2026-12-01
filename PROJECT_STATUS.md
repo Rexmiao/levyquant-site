@@ -81,6 +81,11 @@ The News section (last on the page) starts with the 2026-11-29 Research Desk lau
 
 - At the user's request (relayed by the coordinator session), refreshed the page against what is live, after a five-way check of the live sites and public repositories: the Trading System card (first full paper session on 2026-11-30 and the features added that day, as recorded in the public `docs/VALIDATION.md`; still paper only), Alpha Lab repositioned as a research workbench with eight studies, the Daily Brief's market calendar, PCR's event calendar, and the Research Desk card (company snapshots, AVGO preview, Treasury and credit notes, three free skills). Added a third hero button to Research Desk. News: four merged items on top; older items are left as they are (user: News is dated, do not rewrite it).
 
+## Done on 2026-12-01
+
+- Strategies card now links two notes: the GEX and Max Pain method note and the Kelly sizing note (commit `f4b70dd`).
+- At the user's request, merged "Why Lévy Quant" and "What the Name Means" into one section: intro, the orbits figure (now spanning the whole frame), three short equal-length cards in one row (the name, what a Lévy process is, volatility and Lévy flights), the formula strip and the closing paragraph. The user found six cards too long for background; keep it short. Asset versions: `site.css` and `orbits.js` at `20261201a`.
+
 ## Open items
 
 - **"Learn" card**: done 2026-11-28, now points to the training guide inside the Research Lab, `https://alphalab.levyquant.ai/?view=guide`.

@@ -518,21 +518,19 @@ a.card:focus-visible {
   margin-bottom: 0.5rem;
 }
 
-/* "What the Name Means": orbit figure and three word cards. */
-.word-origin {
-  margin-top: 2.6rem;
-  padding-top: 2rem;
-  border-top: 1px dashed var(--divider);
+/* "Why Lévy Quant": orbit figure, then six cards in three even columns. */
+.grid.name-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
 }
 
-.word-title {
-  font-size: 1.3rem;
-  font-weight: 600;
-  margin: 0 0 1rem;
+@media (max-width: 860px) {
+  .grid.name-grid {
+    grid-template-columns: 1fr;
+  }
 }
 
 .orbit-figure {
-  margin: 0 0 1.2rem;
+  margin: 1.4rem 0 1.2rem;
   border: 1px solid var(--divider);
   border-radius: 8px;
   overflow: hidden;
@@ -557,13 +555,6 @@ a.card:focus-visible {
   color: var(--text-light);
 }
 
-.card .aside {
-  margin-top: 0.7rem;
-  padding-top: 0.6rem;
-  border-top: 1px dashed var(--divider);
-  font-size: 0.86rem;
-  color: var(--text-light);
-}
 
 @media (max-width: 600px) {
   .orbit-canvas {

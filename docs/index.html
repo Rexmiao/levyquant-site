@@ -23,10 +23,10 @@
     />
     <meta name="twitter:card" content="summary" />
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
-    <link rel="stylesheet" href="assets/site.css?v=20261129b" />
+    <link rel="stylesheet" href="assets/site.css?v=20261201a" />
     <script src="assets/site.js?v=20261129b"></script>
     <script src="assets/hero.js?v=20261129b" defer></script>
-    <script src="assets/orbits.js?v=20261129c" defer></script>
+    <script src="assets/orbits.js?v=20261201a" defer></script>
   </head>
   <body>
     <a class="skip" href="#main"><span lang="en">Skip to Content</span><span lang="zh">跳到正文</span></a>
@@ -102,26 +102,37 @@
           <p class="intro">
             <span lang="en"
               >Markets do not move smoothly. Prices drift, wobble, and sometimes jump. Much of the mathematics built
-              for exactly that behaviour carries one name: Paul Lévy.</span
+              for exactly that behaviour carries one name, Paul Lévy, and the name has a long history of its own.</span
             >
             <span lang="zh"
-              >市场不会平滑地运动。价格会漂移、会抖动，有时还会突然跳跃。专门刻画这种行为的数学，很多都冠以同一个名字：保罗·莱维（Paul Lévy）。</span
+              >市场不会平滑地运动。价格会漂移、会抖动，有时还会突然跳跃。专门刻画这种行为的数学，很多都冠以同一个名字：保罗·莱维（Paul Lévy）；而这个名字本身，也有很长的来历。</span
             >
           </p>
-          <div class="grid">
+          <figure class="orbit-figure">
+            <div class="orbit-canvas" data-orbits></div>
+            <figcaption>
+              <span lang="en"
+                >Orbits and jumps. Particles circle a central mass under gravity, with a little random noise; now and
+                then one jumps, by a heavy-tailed amount, to a new orbit (orange). Drift, noise and jumps are the three
+                parts of a Lévy process. An illustration, not a model of any market.</span
+              >
+              <span lang="zh"
+                >轨道与跳跃：粒子在引力下绕中心运转，带一点随机噪声；偶尔有一颗按厚尾分布的幅度跳到新的轨道（橙色）。漂移、噪声和跳跃，正是 Lévy 过程的三个组成部分。这只是示意，不是任何市场的模型。</span
+              >
+            </figcaption>
+          </figure>
+          <div class="grid name-grid">
             <div class="card">
-              <div class="meta">1886–1971</div>
-              <h3><span lang="en">Paul Lévy</span><span lang="zh">保罗·莱维</span></h3>
+              <div class="meta"><span lang="en">French · 1886–1971</span><span lang="zh">法语 · 1886–1971</span></div>
+              <h3><span lang="en">Lévy, the Name</span><span lang="zh">Lévy 这个名字</span></h3>
               <p>
                 <span lang="en"
-                  >A French mathematician, professor at the École Polytechnique, and one of the founders of modern
-                  probability theory. He studied which laws can arise as limits of sums of many independent random
-                  effects, including non-Gaussian ones. Lévy processes, the Lévy–Khintchine formula, Lévy stable laws
-                  and Lévy flights carry his name, and much of what we know about Brownian motion comes from his
-                  work.</span
+                  >A French surname, a form of the Hebrew name Levi (traditionally read as "joined"), said roughly
+                  "lay-VEE". It belongs to Paul Lévy, a founder of modern probability theory; Lévy processes, stable
+                  laws and flights carry his name.</span
                 >
                 <span lang="zh"
-                  >法国数学家，曾任巴黎综合理工学院教授，是现代概率论的奠基人之一。他研究大量独立随机因素叠加后可能出现的极限分布，其中包括非正态的分布。Lévy 过程、Lévy–辛钦公式、Lévy 稳定分布和 Lévy 飞行都以他命名，我们对布朗运动的许多认识也来自他的工作。</span
+                  >法语姓氏，是希伯来名字 Levi（利未，传统上解作“联合”）的一种写法，大致读作“莱维”。它属于现代概率论的奠基人之一保罗·莱维：Lévy 过程、Lévy 稳定分布和 Lévy 飞行都以他命名。</span
                 >
               </p>
             </div>
@@ -130,29 +141,26 @@
               <h3><span lang="en">What a Lévy Process Is</span><span lang="zh">什么是 Lévy 过程</span></h3>
               <p>
                 <span lang="en"
-                  >A random path that starts at zero and has independent, stationary increments: what happens in the
-                  next interval does not depend on the past, and its law depends only on the interval's length, not on
-                  when it starts. Brownian motion with drift is the only such process with continuous paths; allowing
-                  jumps gives the whole family.</span
+                  >A random path that starts at zero and has independent, stationary increments: the next step ignores
+                  the past, and its law depends only on the step's length. Brownian motion with drift is the only one
+                  with continuous paths; allowing jumps gives the whole family.</span
                 >
                 <span lang="zh"
-                  >一条从零出发、增量相互独立且平稳的随机路径：下一段时间里发生什么与过去无关，其规律只取决于时间段的长短，而与它从何时开始无关。带漂移的布朗运动是其中唯一路径连续的一类；允许跳跃，就得到整个过程族。</span
+                  >一条从零出发、增量相互独立且平稳的随机路径：下一步与过去无关，规律只取决于时间段的长短。带漂移的布朗运动是其中唯一路径连续的一类；允许跳跃，就得到整个过程族。</span
                 >
               </p>
             </div>
             <div class="card">
-              <div class="meta"><span lang="en">Markets</span><span lang="zh">市场</span></div>
-              <h3><span lang="en">Why It Matters in Markets</span><span lang="zh">为什么它对市场重要</span></h3>
+              <div class="meta"><span lang="en">Latin · volare</span><span lang="zh">拉丁语 · volare</span></div>
+              <h3><span lang="en">Volatility, a Word for Flying</span><span lang="zh">波动率，一个关于“飞”的词</span></h3>
               <p>
                 <span lang="en"
-                  >Real returns have fat tails and sudden gaps that a Gaussian random walk underrates. Since
-                  Mandelbrot's study of cotton prices (1963), finance has used Lévy-based models for exactly this:
-                  jump-diffusions for option pricing (Merton, 1976), variance gamma and CGMY models, and Lévy-driven
-                  Ornstein–Uhlenbeck processes for stochastic volatility (Barndorff-Nielsen &amp; Shephard,
-                  2001).</span
+                  >Volatility comes, through French, from the Latin volare, "to fly". By happy coincidence, Mandelbrot
+                  named random walks with heavy-tailed step lengths "Lévy flights": mostly short steps, now and then a
+                  very long jump.</span
                 >
                 <span lang="zh"
-                  >真实的收益率有厚尾，也会突然跳空，正态随机游走会低估这些情况。自曼德尔布罗特（Mandelbrot）研究棉花价格（1963）以来，金融学一直用基于 Lévy 过程的模型来处理这类问题：用于期权定价的跳跃扩散模型（Merton，1976）、方差伽马和 CGMY 模型，以及刻画随机波动率的 Lévy 驱动的 Ornstein–Uhlenbeck 过程（Barndorff-Nielsen 与 Shephard，2001）。</span
+                  >Volatility（波动率）经由法语，源自拉丁语 volare，“飞”。巧的是，曼德尔布罗特把步长服从厚尾分布的随机游走称为“Lévy 飞行”：大多是小步，偶尔一大跳。</span
                 >
               </p>
             </div>
@@ -176,89 +184,15 @@
               only noise. The <a href="https://volatility.levyquant.ai/">Lévy Volatility Lab</a> tests a Gamma–OU
               volatility model, a Lévy-driven OU process, against HAR, EWMA and persistence benchmarks on real data,
               and the animation at the top of this page is a simulated Lévy–OU path: an OU process driven by Gaussian
-              noise plus jumps. The accent on the é is his.</span
+              noise plus jumps.</span
             >
             <span lang="zh"
               >我们为什么用这个名字：我们的研究从同一个想法出发——市场风险不只是噪声，还包括跳跃。<a
                 href="https://volatility.levyquant.ai/"
                 >Lévy 波动率实验室</a
-              >在真实数据上把 Gamma–OU 波动率模型（一种 Lévy 驱动的 OU 过程）与 HAR、EWMA 和持续性基准对比；本页顶部的动画就是一条模拟的 Lévy–OU 路径，即由高斯噪声加跳跃驱动的 OU 过程。é 上的那一撇，来自他的名字。</span
+              >在真实数据上把 Gamma–OU 波动率模型（一种 Lévy 驱动的 OU 过程）与 HAR、EWMA 和持续性基准对比；本页顶部的动画就是一条模拟的 Lévy–OU 路径，即由高斯噪声加跳跃驱动的 OU 过程。</span
             >
           </p>
-
-          <div class="word-origin">
-            <p class="label"><span lang="en">The Word</span><span lang="zh">这个词</span></p>
-            <h3 class="word-title"><span lang="en">What the Name Means</span><span lang="zh">这个名字是什么意思</span></h3>
-            <figure class="orbit-figure">
-              <div class="orbit-canvas" data-orbits></div>
-              <figcaption>
-                <span lang="en"
-                  >Orbits and jumps. Particles circle a central mass under gravity, with a little random noise; now and
-                  then one jumps, by a heavy-tailed amount, to a new orbit (orange). Drift, noise and jumps are the three
-                  parts of a Lévy process. An illustration, not a model of any market.</span
-                >
-                <span lang="zh"
-                  >轨道与跳跃：粒子在引力下绕中心运转，带一点随机噪声；偶尔有一颗按厚尾分布的幅度跳到新的轨道（橙色）。漂移、噪声和跳跃，正是 Lévy 过程的三个组成部分。这只是示意，不是任何市场的模型。</span
-                >
-              </figcaption>
-            </figure>
-            <div class="grid word-grid">
-              <div class="card">
-                <div class="meta"><span lang="en">French · [le.vi]</span><span lang="zh">法语 · [le.vi]</span></div>
-                <h3><span lang="en">Lévy, the Name</span><span lang="zh">Lévy 这个姓</span></h3>
-                <p>
-                  <span lang="en"
-                    >Lévy is a French surname, not an everyday French word. It is a French form of the Hebrew name Levi,
-                    traditionally borne by Jewish families of Levite descent. The accent marks the closed French é, so it
-                    sounds roughly "lay-VEE".</span
-                  >
-                  <span lang="zh"
-                    >Lévy 是法语里的姓氏，不是日常法语单词。它是希伯来名字 Levi（利未）的一种法语写法，传统上多为利未人后裔的犹太家族所用。é 上的那一撇表示闭口的 é 音，大致读作“莱维”。</span
-                  >
-                </p>
-              </div>
-              <div class="card">
-                <div class="meta"><span lang="en">Genesis 29:34</span><span lang="zh">《创世记》29:34</span></div>
-                <h3><span lang="en">Levi, the Story</span><span lang="zh">利未的故事</span></h3>
-                <p>
-                  <span lang="en"
-                    >The name comes from the Hebrew Bible, not from Greek or Roman myth. Levi is the third son of Jacob
-                    and Leah; naming him, Leah says her husband will now be "joined" to her, and the name is
-                    traditionally read that way, though scholars debate its real origin. His descendants, the Levites,
-                    were set apart to serve at the sanctuary; instead of a tribal territory they received towns among
-                    the other tribes.</span
-                  >
-                  <span lang="zh"
-                    >这个名字的典故出自《圣经》，而不是希腊罗马神话。利未是雅各和利亚的第三个儿子；利亚给他起名时说，丈夫“必与我联合”（和合本），这个名字传统上就解作“联合”，不过学界对它的真实来源仍有争议。他的后代利未人被分别出来在圣所事奉，没有分得支派的地业，只在各支派中分得一些城邑。</span
-                  >
-                </p>
-                <p class="aside">
-                  <span lang="en"
-                    >Leviathan, the sea monster, sounds alike. Its origin is uncertain; some lexicons link its root, "to
-                    twine", to Levi's "joined". The likeness is in the words only; the two share no story.</span
-                  >
-                  <span lang="zh"
-                    >海怪“利维坦”（Leviathan）读音相近，词源并无定论；有些辞书把它意为“缠绕”的词根与利未的“联合”联系起来。这只是字面上的亲缘，两者并无共同的故事。</span
-                  >
-                </p>
-              </div>
-              <div class="card">
-                <div class="meta"><span lang="en">Latin · volare</span><span lang="zh">拉丁语 · volare</span></div>
-                <h3><span lang="en">Volatility, a Word for Flying</span><span lang="zh">波动率，一个关于“飞”的词</span></h3>
-                <p>
-                  <span lang="en"
-                    >Volatility goes back, through French, to the Latin volatilis, "flying, fleeting", from volare, "to
-                    fly". By happy coincidence the two words meet in mathematics: Benoît Mandelbrot named random walks
-                    with power-law, heavy-tailed step lengths "Lévy flights", after the mathematician Paul Lévy: mostly
-                    short steps, now and then a very long jump.</span
-                  >
-                  <span lang="zh"
-                    >Volatility（波动率）经由法语，最终源自拉丁语 volatilis，意为“会飞的、易逝的”，词根是动词 volare，“飞”。巧的是，这两个词在数学里相遇：曼德尔布罗特以数学家保罗·莱维之名，把步长服从幂律（厚尾）分布的随机游走称为“Lévy 飞行”——大多是小步，偶尔一大跳。</span
-                  >
-                </p>
-              </div>
-            </div>
-          </div>
         </div>
       </section>
       <section id="share">
